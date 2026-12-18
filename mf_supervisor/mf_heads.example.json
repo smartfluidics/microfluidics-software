@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "heads": {
+    "A": {
+      "com": "COM12",
+      "connected": true,
+      "serial_number": "357638923530",
+      "vid": 1155,
+      "pid": 22336,
+      "hwid": "USB VID:PID=0483:5740 SER=357638923530 LOCATION=1-3",
+      "description": "Устройство с последовательным интерфейсом USB (COM12)",
+      "role": "A"
+    },
+    "B": {
+      "com": "COM13",
+      "connected": true,
+      "serial_number": "357238583530",
+      "vid": 1155,
+      "pid": 22336,
+      "hwid": "USB VID:PID=0483:5740 SER=357238583530 LOCATION=1-1",
+      "description": "Устройство с последовательным интерфейсом USB (COM13)",
+      "role": "B"
+    }
+  }
+}

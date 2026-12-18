@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local runtime / experiment data
+logs/
+!logs/.gitkeep
+scans/*
+!scans/.gitkeep
+campaign_runs/*
+!campaign_runs/.gitkeep
+bayes_runs/*
+!bayes_runs/.gitkeep
+campaign_runs_*/
+mf_heads.json
+mf_heads.json.bak
+*.tif
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Installers / large binaries
+*.exe
+*.msi
+
+*.log
+

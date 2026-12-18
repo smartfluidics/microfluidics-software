@@ -1,0 +1,8 @@
+﻿Portable pack source notes
+==========================
+Lab code synced from: Desktop\mf_supervised_lab
+Local pack:           Desktop\mf_portable_supervisor\portable\MF\
+USB pack:             E:\MF\MF\
+Start:                START_MF.bat  (or START_SUPERVISOR.bat)
+Main notebook:        project\closed_loop_run.ipynb
+Runtime:              portable\MF\runtime  (gitignored, ~1.3 GB)

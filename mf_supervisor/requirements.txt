@@ -1,0 +1,13 @@
+# Lean deps for MF + Ocean + closed-loop (Windows)
+pymodbus>=3.6,<4
+pyserial>=3.5
+PyYAML>=6.0
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+ipykernel>=6.0
+notebook>=6.5,<8
+# matplotlib 3.11 Agg can fatal-crash Jupyter on this Windows box
+matplotlib>=3.9,<3.10
+seabreeze

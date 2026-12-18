@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+logs/
+project/logs/
+project/scans/
+scans/
+campaign_runs/
+bayes_runs/
+.venv/
+*.log
+.DS_Store
+Thumbs.db
+
+# debug / local noise
+_debug_usb.bat
+_usb_*.txt
+mf_heads.json
+
+# portable runtime is huge (~1.3 GB) — rebuild via make_portable.bat
+portable/MF/runtime/
+portable/_mf_helper_pack.tar.gz
+portable/_bar2_helper_pack.tar.gz
+portable/MF/project/logs/
+portable/MF/project/scans/
+portable/MF/project/campaign_runs/
+portable/MF/project/__pycache__/
+portable/MF/project/**/__pycache__/
+portable/MF/project/**/mf_heads.json

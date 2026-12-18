@@ -1,0 +1,21 @@
+# conda env for бар2_helper (recommended on Windows)
+name: bar2-helper
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - pyyaml
+  - pyserial
+  - ipykernel
+  - notebook
+  - pip
+  - pip:
+      - "pymodbus>=3.6,<4"
+      - seabreeze
+      # 3.11.x Agg crashes this PC (Windows fatal 0xc06d007f in transforms.get_affine)
+      - "matplotlib>=3.9,<3.10"

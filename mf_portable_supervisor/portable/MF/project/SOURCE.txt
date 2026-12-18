@@ -1,0 +1,5 @@
+﻿PORTABLE SUPERVISOR PROJECT
+Source: C:\Users\kupriianenko\Desktop\mf_supervised_lab
+Synced: 2026-12-18 13:57:17
+Main notebook: closed_loop_run.ipynb
+Also: supervised_check.ipynb

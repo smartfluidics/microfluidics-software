@@ -1,0 +1,5 @@
+Git branch: backup/pre-device-supervisor-20261130
+Git commit: aa4d8e9
+Desktop copy: C:\Users\kupriianenko\Desktop\mf_closed_loop_BACKUP_2026-11-30_pre_supervisor
+
+git checkout backup/pre-device-supervisor-20261130

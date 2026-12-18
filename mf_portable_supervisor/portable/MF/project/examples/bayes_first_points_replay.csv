@@ -1,0 +1,21 @@
+round,TEOS,Ag,ASC,Cit,PVP,PEG,KOH,CTAB,selected_velocities,comment
+round_172,0,223,223,0,264,201,312,0,"[0, 223, 223, 0, 264, 201, 312, 0]",bayes 172 aligned_pca first-20 replay
+round_173,0,189,189,201,207,209,194,0,"[0, 189, 189, 201, 207, 209, 194, 0]",bayes 173 aligned_pca first-20 replay
+round_174,0,187,187,304,174,140,195,0,"[0, 187, 187, 304, 174, 140, 195, 0]",bayes 174 aligned_pca first-20 replay
+round_175,0,272,272,135,223,225,146,0,"[0, 272, 272, 135, 223, 225, 146, 0]",bayes 175 aligned_pca first-20 replay
+round_176,0,252,252,153,0,223,372,0,"[0, 252, 252, 153, 0, 223, 372, 0]",bayes 176 aligned_pca first-20 replay
+round_177,0,255,255,0,287,0,224,234,"[0, 255, 255, 0, 287, 0, 224, 234]",bayes 177 aligned_pca first-20 replay
+round_178,0,221,221,0,208,232,197,142,"[0, 221, 221, 0, 208, 232, 197, 142]",bayes 178 aligned_pca first-20 replay
+round_179,0,211,211,370,0,206,212,0,"[0, 211, 211, 370, 0, 206, 212, 0]",bayes 179 aligned_pca first-20 replay
+round_180,0,263,263,0,0,295,294,149,"[0, 263, 263, 0, 0, 295, 294, 149]",bayes 180 aligned_pca first-20 replay
+round_181,0,227,227,127,173,319,153,0,"[0, 227, 227, 127, 173, 319, 153, 0]",bayes 181 aligned_pca first-20 replay
+round_182,0,234,234,0,158,201,198,209,"[0, 234, 234, 0, 158, 201, 198, 209]",bayes 182 aligned_pca first-20 replay
+round_183,0,245,245,183,184,174,214,0,"[0, 245, 245, 183, 184, 174, 214, 0]",bayes 183 aligned_pca first-20 replay
+round_184,0,314,314,0,0,241,264,182,"[0, 314, 314, 0, 0, 241, 264, 182]",bayes 184 aligned_pca first-20 replay
+round_185,0,245,245,196,0,274,285,0,"[0, 245, 245, 196, 0, 274, 285, 0]",bayes 185 aligned_pca first-20 replay
+round_186,0,183,183,307,0,191,319,0,"[0, 183, 183, 307, 0, 191, 319, 0]",bayes 186 aligned_pca first-20 replay
+round_187,0,308,308,0,365,183,143,0,"[0, 308, 308, 0, 365, 183, 143, 0]",bayes 187 aligned_pca first-20 replay
+round_188,0,270,270,0,188,172,241,130,"[0, 270, 270, 0, 188, 172, 241, 130]",bayes 188 aligned_pca first-20 replay
+round_189,0,268,268,0,239,0,233,261,"[0, 268, 268, 0, 239, 0, 233, 261]",bayes 189 aligned_pca first-20 replay
+round_190,0,216,216,0,380,0,404,0,"[0, 216, 216, 0, 380, 0, 404, 0]",bayes 190 aligned_pca first-20 replay
+round_191,0,187,187,211,149,328,124,0,"[0, 187, 187, 211, 149, 328, 124, 0]",bayes 191 aligned_pca first-20 replay

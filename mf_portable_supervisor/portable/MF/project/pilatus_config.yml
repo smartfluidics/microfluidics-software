@@ -1,0 +1,83 @@
+# Pilatus detector configuration (SAXS). Feature is OFF until a notebook
+# explicitly attach_pilatus() — UV closed_loop_run.ipynb never imports this.
+
+enabled: false
+measure_mode: ocean   # ocean | pilatus | both  (notebooks override)
+
+detector:
+  # Tango device name for the Pilatus detector at the beamline
+  device_name: "murr/detectors/pilatus2d"
+
+  # Exposure time in seconds. expose() blocks a worker thread for this long.
+  exposure_time: 0.5
+
+  # Number of images per StartAcq call
+  nimages: 1
+
+  # Energy threshold in eV (Pilatus3 adjustable threshold)
+  threshold: 4500
+
+  # Output directory ON THE DETECTOR / NFS server (Linux path).
+  # Linux fstab: 10.4.2.4:/lima_data /lima_data nfs nofail,noac 0 0
+  # Windows:     scripts/setup_lima_nfs.ps1
+  #   mounts export -> L:\  and exposes same name as C:\lima_data
+  image_path: "/lima_data"
+
+  # Local view of the share on this PC.
+  # After successful setup_lima_nfs.ps1: C:\lima_data -> L:\ (same name as Linux).
+  # Until NFS mounts: use L:\ directly.
+  local_root: "L:\\"
+
+  # Server-side prefix to rewrite when resolving last_image_path on Windows.
+  remote_root: "/lima_data"
+
+  # Local durable copy on this PC (NFS can drop). Always copy after shot.
+  archive_dir: "scans/saxs_archive"
+
+  # File naming pattern. {row} is filled from context during acquire.
+  file_pattern: "exp_{row:03d}.tif"
+
+  # Optional: set TANGO_HOST env var before connecting.
+  # Example: "tango://beamline-control:10000"
+  # null means use whatever TANGO_HOST is already set in the environment.
+  tango_host: "10.4.2.2:10000"
+
+dual:
+  # Order of acquires when measure_mode=both
+  order: [ocean, pilatus]
+  settle_s: 0.5
+  # Which path becomes PointResult.sample_path / primary y
+  primary_source: ocean
+
+# Geometry for 1D SAXS reduction (azimuthal average → I(q) / I(r)).
+# Without sample_detector_mm + wavelength_A the Hub plots I vs r [pix].
+geometry:
+  # From oper-pc refined.yml / Desktop/calibration (AgBh, Apr–Oct 2026).
+  # dist=2.7925 m, λ=1.445 Å, center ≈ (446.5, 112.8) px.
+  pixel_size_mm: 0.172
+  sample_detector_mm: 2792.528
+  wavelength_A: 1.445
+  q_unit: "nm^-1"               # autosaxs / beamline convention
+  beam_center: [446.47, 112.78]  # NEVER leave null — auto-center hits detector middle
+  beamstop_radius_pix: 8        # vitrine/low-q: keep small so curve is not cropped at start
+  polarization_factor: null     # synchrotron: +1 horiz / -1 vert; null = off
+  subtract_background: true     # sibling *_background.tif
+  background_mode: "1d"         # 1d = point-match on I(q); 2d = pixel subtract
+  subtract_q_min: 2.0           # nm^-1 high-q tail (detector ~to 2.9)
+  subtract_q_max: 2.7
+  r_min_pix: 0
+  r_max_pix: null
+  min_pixels: 8
+
+# Image descriptor extraction — drives the optimizer's objective function.
+objective:
+  mode: "maximize"
+  primary: "total_intensity"
+  metrics:
+    - total_intensity
+    - max_intensity
+    - mean_intensity
+    - std_intensity
+    - snr
+    - center_x
+    - center_y

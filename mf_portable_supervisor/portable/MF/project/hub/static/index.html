@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MF Hub — витрина</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a222d;
+      --text: #e7ecf3;
+      --muted: #8b9bb4;
+      --accent: #3d8bfd;
+      --ok: #3dd68c;
+      --bad: #ff6b6b;
+      --line: #2a3544;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg); color: var(--text);
+      min-height: 100vh;
+    }
+    header {
+      padding: 14px 20px; border-bottom: 1px solid var(--line);
+      display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap;
+    }
+    header h1 { font-size: 1.1rem; margin: 0; font-weight: 600; }
+    .pill {
+      font-size: 0.75rem; padding: 3px 8px; border-radius: 999px;
+      background: var(--panel); color: var(--muted); border: 1px solid var(--line);
+    }
+    .pill.on { color: var(--ok); border-color: #2a6b4a; }
+    .pill.off { color: var(--bad); }
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 16px; padding: 16px; max-width: 1400px; margin: 0 auto;
+    }
+    @media (max-width: 960px) { main { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: 10px; padding: 14px 16px;
+    }
+    .card.full { grid-column: 1 / -1; }
+    .card h2 { margin: 0 0 10px; font-size: 0.95rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 500; }
+    .err { color: var(--bad); font-size: 0.85rem; }
+    canvas { width: 100%; height: 320px; background: #121820; border-radius: 8px; }
+    #saxsCanvas {
+      display: block; width: 100%; height: 460px; background: #ffffff;
+      border-radius: 8px;
+    }
+    .saxsLegend {
+      display: flex; flex-wrap: wrap; gap: 14px 22px;
+      margin: 10px 0 0; padding: 8px 4px 0;
+      font-size: 0.88rem; color: var(--text);
+    }
+    .saxsLegend .item {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--muted);
+    }
+    .saxsLegend .swatch {
+      width: 34px; height: 3px; border-radius: 1px; background: #888;
+      flex: 0 0 auto;
+    }
+    .saxsLegend .item strong { color: var(--text); font-weight: 500; }
+    .saxsRow {
+      display: grid; grid-template-columns: 1fr 220px; gap: 12px; align-items: stretch;
+    }
+    @media (max-width: 900px) { .saxsRow { grid-template-columns: 1fr; } }
+    #saxsThumb {
+      display: block; width: 100%; height: 220px; background: #121820;
+      border-radius: 8px; image-rendering: pixelated;
+    }
+    .meta { color: var(--muted); font-size: 0.8rem; margin-top: 8px; }
+    .path { font-family: ui-monospace, Consolas, monospace; word-break: break-all; }
+    .actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; align-items: center; }
+    button {
+      background: var(--accent); color: #fff; border: 0; border-radius: 6px;
+      padding: 7px 12px; cursor: pointer; font-size: 0.85rem;
+    }
+    button.secondary { background: #2c3a4d; }
+    button:disabled { opacity: 0.5; cursor: default; }
+    input.cap {
+      width: 72px; background: #121820; color: var(--text);
+      border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px;
+      font-size: 0.82rem;
+    }
+    .warn { color: #ffb020; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MF Device Hub — витрина</h1>
+    <span id="conn" class="pill off">connecting…</span>
+    <span id="ts" class="pill">ts —</span>
+    <span id="msg" class="pill">—</span>
+    <span id="oceanPill" class="pill off">ocean —</span>
+    <span id="saxsPill" class="pill off">saxs —</span>
+    <span id="budgetPill" class="pill">budget —</span>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Насосы</h2>
+      <div id="heads"></div>
+      <div class="actions">
+        <button id="btnCloseA">valves_close A</button>
+        <button id="btnCloseB">valves_close B</button>
+        <button id="btnCloseAll" class="secondary">valves_close all</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Спектр Ocean (обновление ~2 с)</h2>
+      <canvas id="spec" width="900" height="320"></canvas>
+      <div id="specMeta" class="meta">нет кадра</div>
+      <div id="specErr" class="err"></div>
+    </section>
+    <section class="card full">
+      <h2>SAXS — log I vs q (linear) / I(r) после азимутального усреднения</h2>
+      <div class="saxsRow">
+        <canvas id="saxsCanvas" width="1100" height="460"></canvas>
+        <canvas id="saxsThumb" width="220" height="220"></canvas>
+      </div>
+      <div id="saxsLegend" class="saxsLegend"></div>
+      <div id="saxsMeta" class="meta">нет кадра в текущей папке</div>
+      <div id="saxsPath" class="meta path"></div>
+      <div id="saxsErr" class="err"></div>
+    </section>
+    <section class="card full">
+      <h2>Расход кампании (мл)</h2>
+      <p class="meta" style="margin-top:0">
+        Сначала прочерки. Впиши лимит (cap) → «Применить».
+        Счётчик used стартует с <b>camp.start()</b>; набор в шприц не выше остатка left.
+      </p>
+      <div id="budget"></div>
+      <div class="actions">
+        <button id="btnBudgetApply">Применить лимиты</button>
+        <span id="budgetMsg" class="meta"></span>
+      </div>
+    </section>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const headsEl = $("heads");
+    const budgetEl = $("budget");
+    const canvas = $("spec");
+    const ctx = canvas.getContext("2d");
+    let lastBudgetRows = [];
+
+    function dash(v) {
+      return (v === null || v === undefined || Number.isNaN(v)) ? "—" : v;
+    }
+
+    function renderHeads(heads) {
+      if (!heads || !Object.keys(heads).length) {
+        headsEl.innerHTML = "<p class='err'>нет данных голов</p>";
+        return;
+      }
+      let html = "";
+      for (const role of Object.keys(heads).sort()) {
+        const h = heads[role];
+        html += `<h3 style="margin:12px 0 6px;font-size:0.9rem">${role} · ${h.com || "—"} · ${h.connected ? "online" : "offline"}</h3>`;
+        if (h.error) html += `<p class="err">${h.error}</p>`;
+        if (!h.pumps || !h.pumps.length) {
+          html += "<p class='meta'>нет активных насосов</p>";
+          continue;
+        }
+        html += "<table><thead><tr><th>#</th><th>name</th><th>motor</th><th>valve</th><th>Vnow</th><th>Vtgt</th><th>speed</th></tr></thead><tbody>";
+        for (const p of h.pumps) {
+          html += `<tr><td>${p.i}</td><td>${p.name}</td><td>${p.motor}</td><td>${p.valve}</td><td>${p.vnow}</td><td>${p.vtgt}</td><td>${p.speed}</td></tr>`;
+        }
+        html += "</tbody></table>";
+      }
+      headsEl.innerHTML = html;
+    }
+
+    function renderBudget(budget) {
+      const rows = (budget && budget.rows) || [];
+      lastBudgetRows = rows;
+      const tracking = !!(budget && budget.tracking);
+      $("budgetPill").textContent = tracking ? "budget tracking" : "budget idle";
+      $("budgetPill").className = "pill " + (tracking ? "on" : "");
+      if (!rows.length) {
+        budgetEl.innerHTML = "<p class='meta'>нет портов — выполни ячейку Lab (ports) в notebook</p>";
+        return;
+      }
+      let html = "<table><thead><tr><th>name</th><th>used</th><th>cap (мл)</th><th>left</th></tr></thead><tbody>";
+      for (const r of rows) {
+        const used = dash(r.used_ml);
+        const left = dash(r.left_ml);
+        const cls = r.exhausted ? " class='err'" : "";
+        const capVal = (r.cap_ml === null || r.cap_ml === undefined) ? "" : r.cap_ml;
+        html += `<tr${cls}><td>${r.name}</td><td>${used}</td>` +
+          `<td><input class="cap" data-name="${r.name}" type="number" min="0" step="0.1" placeholder="—" value="${capVal}"></td>` +
+          `<td>${left}</td></tr>`;
+      }
+      html += "</tbody></table>";
+      budgetEl.innerHTML = html;
+    }
+
+    function niceTicks(min, max, count) {
+      if (!(max > min)) return [min];
+      const span = max - min;
+      const raw = span / Math.max(count, 1);
+      const pow = Math.pow(10, Math.floor(Math.log10(raw)));
+      const err = raw / pow;
+      let step = pow;
+      if (err >= 7.5) step = 10 * pow;
+      else if (err >= 3.5) step = 5 * pow;
+      else if (err >= 1.5) step = 2 * pow;
+      const t0 = Math.ceil(min / step) * step;
+      const out = [];
+      for (let v = t0; v <= max + step * 1e-6; v += step) out.push(v);
+      return out.length ? out : [min, max];
+    }
+
+    function renderSpectrum(spec) {
+      const w = canvas.width, h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = "#121820";
+      ctx.fillRect(0, 0, w, h);
+      if (!spec || !spec.wl || !spec.wl.length) {
+        $("specMeta").textContent = "нет кадра (нужен Ocean + dark/bg для absorbance)";
+        return;
+      }
+      const wlMin = (spec.wl_min != null) ? Number(spec.wl_min) : 200;
+      const wlMax = (spec.wl_max != null) ? Number(spec.wl_max) : 800;
+      const xs = [], ys = [];
+      for (let i = 0; i < spec.wl.length; i++) {
+        if (spec.wl[i] >= wlMin && spec.wl[i] <= wlMax) {
+          xs.push(spec.wl[i]); ys.push(spec.y[i]);
+        }
+      }
+      if (!xs.length) {
+        $("specMeta").textContent = `нет точек в ${wlMin}–${wlMax} nm`;
+        return;
+      }
+      let xmin = Math.min(wlMin, Math.min(...xs)), xmax = Math.max(wlMax, Math.max(...xs));
+      if (xmin > wlMin) xmin = wlMin;
+      if (xmax < wlMax) xmax = wlMax;
+      let ymin = Math.min(...ys), ymax = Math.max(...ys);
+      if (!(ymax > ymin)) { ymin -= 0.05; ymax += 0.05; }
+      // amax/lmax from *displayed* window (≥ wlMin), not raw server peak below 200 nm
+      let iMax = 0;
+      for (let i = 1; i < ys.length; i++) if (ys[i] > ys[iMax]) iMax = i;
+      const amaxView = ys[iMax];
+      const lmaxView = xs[iMax];
+      const padL = 52, padR = 16, padT = 18, padB = 36;
+      const plotW = w - padL - padR, plotH = h - padT - padB;
+      const xscale = plotW / Math.max(xmax - xmin, 1e-9);
+      const yscale = plotH / Math.max(ymax - ymin, 1e-9);
+      const X = (v) => padL + (v - xmin) * xscale;
+      const Y = (v) => padT + (ymax - v) * yscale;
+
+      ctx.strokeStyle = "#3a4658";
+      ctx.lineWidth = 1;
+      ctx.strokeRect(padL, padT, plotW, plotH);
+      ctx.fillStyle = "#8b9bb4";
+      ctx.font = "11px Segoe UI, sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
+      for (const xv of niceTicks(xmin, xmax, 6)) {
+        const x = X(xv);
+        ctx.strokeStyle = "#243041";
+        ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + plotH); ctx.stroke();
+        ctx.fillStyle = "#8b9bb4";
+        ctx.fillText(String(Math.round(xv)), x, padT + plotH + 6);
+      }
+      ctx.textAlign = "right";
+      ctx.textBaseline = "middle";
+      for (const yv of niceTicks(ymin, ymax, 5)) {
+        const y = Y(yv);
+        ctx.strokeStyle = "#243041";
+        ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + plotW, y); ctx.stroke();
+        ctx.fillStyle = "#8b9bb4";
+        const label = Math.abs(yv) >= 10 ? yv.toFixed(1) : yv.toFixed(3);
+        ctx.fillText(label, padL - 6, y);
+      }
+      ctx.save();
+      ctx.translate(14, padT + plotH / 2);
+      ctx.rotate(-Math.PI / 2);
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillStyle = "#8b9bb4";
+      ctx.fillText(spec.kind === "absorbance" ? "A" : "intensity", 0, 0);
+      ctx.restore();
+      ctx.textAlign = "center";
+      ctx.textBaseline = "bottom";
+      ctx.fillText("λ, nm", padL + plotW / 2, h - 2);
+
+      ctx.strokeStyle = "#3d8bfd";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      for (let i = 0; i < xs.length; i++) {
+        const x = X(xs[i]), y = Y(ys[i]);
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+      ctx.strokeStyle = "#666";
+      ctx.setLineDash([4, 4]);
+      const px = X(lmaxView);
+      ctx.beginPath(); ctx.moveTo(px, padT); ctx.lineTo(px, padT + plotH); ctx.stroke();
+      ctx.setLineDash([]);
+      $("specMeta").textContent =
+        `kind=${spec.kind}  Amax=${amaxView.toFixed(4)} @ ${lmaxView.toFixed(2)} nm  X=[${xmin.toFixed(0)}–${xmax.toFixed(0)}] nm  Y=[${ymin.toFixed(3)}–${ymax.toFixed(3)}]  n=${xs.length}`;
+    }
+
+    let lastSaxsKey = "";
+    function clearSaxsCanvas(id, msg) {
+      const c = $(id);
+      if (!c) return;
+      const g = c.getContext("2d");
+      g.fillStyle = "#121820";
+      g.fillRect(0, 0, c.width, c.height);
+      if (msg) {
+        g.fillStyle = "#8b9bb4";
+        g.font = "14px Segoe UI, sans-serif";
+        g.textAlign = "center";
+        g.fillText(msg, c.width / 2, c.height / 2);
+      }
+    }
+    function paintSaxsThumb(bmp) {
+      const c = $("saxsThumb");
+      if (!c || !bmp) return;
+      const g = c.getContext("2d");
+      g.fillStyle = "#121820";
+      g.fillRect(0, 0, c.width, c.height);
+      const pad = 6;
+      const s = Math.min((c.width - 2 * pad) / bmp.width, (c.height - 2 * pad) / bmp.height);
+      const dw = bmp.width * s, dh = bmp.height * s;
+      g.imageSmoothingEnabled = bmp.width > 64;
+      g.drawImage(bmp, (c.width - dw) / 2, (c.height - dh) / 2, dw, dh);
+    }
+    function _saxsPts(xs, ys, isQ) {
+      const pts = [];
+      for (let i = 0; i < xs.length; i++) {
+        const x = Number(xs[i]), y = Number(ys[i]);
+        if (!Number.isFinite(x) || !Number.isFinite(y) || y <= 0) continue;
+        if (isQ && x <= 0) continue;
+        pts.push([x, y]);
+      }
+      return pts;
+    }
+    function renderSaxsCurve(curve) {
+      // Same frame as agreed plot: log I vs linear q, fixed wide limits, clean legend box.
+      const c = $("saxsCanvas");
+      if (!c || !curve || !curve.x || !curve.I) {
+        clearSaxsCanvas("saxsCanvas", "нет 1D кривой");
+        return;
+      }
+      const isQ = String(curve.x_kind || "").indexOf("q") === 0;
+      let series = Array.isArray(curve.series) ? curve.series.slice() : null;
+      if (!series || !series.length) {
+        series = [{ id: "point", label: "point", color: "#1f77b4", lw: 1.8, x: curve.x, I: curve.I }];
+      }
+      const shortLabel = (s) => {
+        if (s.id === "buffer") return "buffer TEOS";
+        if (s.id === "point") return "point";
+        if (s.id === "subtracted") {
+          const sc = curve.subtract && curve.subtract.scale;
+          return (typeof sc === "number") ? ("subtracted  scale=" + sc.toFixed(3)) : "subtracted";
+        }
+        return s.label || s.id || "curve";
+      };
+      const prepared = series.map((s) => ({
+        ...s,
+        pts: _saxsPts(s.x || [], s.I || [], isQ),
+        color: s.color || "#1f77b4",
+        lw: Number(s.lw) || (s.id === "subtracted" ? 2.4 : 1.55),
+        label: shortLabel(s),
+      })).filter((s) => s.pts.length);
+      if (!prepared.length) {
+        clearSaxsCanvas("saxsCanvas", "I≤0 после усреднения");
+        return;
+      }
+      const g = c.getContext("2d");
+      const W = c.width, H = c.height;
+      const padL = 78, padR = 20, padT = 24, padB = 52;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      g.fillStyle = "#ffffff";
+      g.fillRect(0, 0, W, H);
+      g.strokeStyle = "#444";
+      g.lineWidth = 1.2;
+      g.strokeRect(padL + 0.5, padT + 0.5, plotW, plotH);
+
+      // Limits from buffer/point (not noisy subtracted), with padding — no crop, no empty void.
+      let xmaxData = 0, ymaxData = 0, yminMain = Infinity;
+      prepared.forEach((s) => {
+        if (s.id === "subtracted") return;
+        s.pts.forEach((p) => {
+          xmaxData = Math.max(xmaxData, p[0]);
+          ymaxData = Math.max(ymaxData, p[1]);
+          yminMain = Math.min(yminMain, p[1]);
+        });
+      });
+      if (!(ymaxData > 0)) {
+        prepared.forEach((s) => s.pts.forEach((p) => {
+          xmaxData = Math.max(xmaxData, p[0]);
+          ymaxData = Math.max(ymaxData, p[1]);
+          yminMain = Math.min(yminMain, p[1]);
+        }));
+      }
+      const xmin = isQ ? 0 : Math.min.apply(null, prepared[0].pts.map((p) => p[0]));
+      const xmax = isQ
+        ? Math.ceil((xmaxData * 1.08) * 10) / 10
+        : Math.max(xmaxData * 1.05, xmin + 1e-9);
+      const logMax = Math.ceil(Math.log10(Math.max(ymaxData * 2.5, 10)));
+      const logMin = Math.floor(Math.log10(Math.max(Math.min(yminMain, ymaxData * 1e-3), 1e-4)));
+      const X = (x) => padL + ((x - xmin) / Math.max(xmax - xmin, 1e-12)) * plotW;
+      const Y = (y) => padT + (1 - (Math.log10(Math.max(y, Math.pow(10, logMin))) - logMin) / Math.max(logMax - logMin, 1e-12)) * plotH;
+
+      // grid + ticks
+      g.strokeStyle = "#e0e0e0";
+      g.lineWidth = 1;
+      g.fillStyle = "#444";
+      g.font = "12px Segoe UI, sans-serif";
+      g.textAlign = "right";
+      for (let d = logMin; d <= logMax; d++) {
+        const yy = Y(Math.pow(10, d));
+        g.beginPath(); g.moveTo(padL, yy); g.lineTo(padL + plotW, yy); g.stroke();
+        g.fillText("1e" + d, padL - 8, yy + 4);
+      }
+      const nX = 7;
+      g.textAlign = "center";
+      for (let i = 0; i <= nX; i++) {
+        const xv = xmin + (i / nX) * (xmax - xmin);
+        const xx = X(xv);
+        g.strokeStyle = "#e0e0e0";
+        g.beginPath(); g.moveTo(xx, padT); g.lineTo(xx, padT + plotH); g.stroke();
+        g.fillStyle = "#444";
+        g.fillText(isQ ? xv.toFixed(1) : String(Math.round(xv)), xx, H - 28);
+      }
+
+      // clip curves to axes
+      g.save();
+      g.beginPath();
+      g.rect(padL, padT, plotW, plotH);
+      g.clip();
+      prepared.forEach((s) => {
+        g.strokeStyle = s.color;
+        g.lineWidth = s.lw;
+        g.beginPath();
+        let started = false;
+        s.pts.forEach((p) => {
+          if (p[0] < xmin || p[0] > xmax) return;
+          const x = X(p[0]), y = Y(p[1]);
+          if (!started) { g.moveTo(x, y); started = true; }
+          else g.lineTo(x, y);
+        });
+        g.stroke();
+      });
+      g.restore();
+      g.strokeStyle = "#444";
+      g.lineWidth = 1.2;
+      g.strokeRect(padL + 0.5, padT + 0.5, plotW, plotH);
+
+      // axes labels
+      g.fillStyle = "#111";
+      g.font = "13px Segoe UI, sans-serif";
+      g.textAlign = "center";
+      g.fillText(curve.x_label || (isQ ? "q / nm⁻¹ (linear)" : "r, pix"), padL + plotW / 2, H - 8);
+      g.save();
+      g.translate(16, padT + plotH / 2);
+      g.rotate(-Math.PI / 2);
+      g.fillText(curve.y_label || "Intensity / a.u.", 0, 0);
+      g.restore();
+
+      // HTML legend (not on canvas — never clipped by CSS scale)
+      const leg = $("saxsLegend");
+      if (leg) {
+        leg.innerHTML = prepared.map((s) =>
+          `<span class="item"><span class="swatch" style="background:${s.color}"></span><strong>${s.label}</strong></span>`
+        ).join("");
+      }
+    }
+    function renderSaxs(frame) {
+      const meta = $("saxsMeta");
+      const pathEl = $("saxsPath");
+      if (!frame || (!frame.curve && !frame.thumb_png_b64 && !frame.thumb_url)) {
+        clearSaxsCanvas("saxsCanvas", frame && frame.error ? ("ошибка: " + frame.error) : "нет кадра в текущей папке");
+        clearSaxsCanvas("saxsThumb", "");
+        const leg0 = $("saxsLegend");
+        if (leg0) leg0.innerHTML = "";
+        if (meta) meta.textContent = frame && frame.error ? ("ошибка: " + frame.error) : "нет кадра в текущей папке";
+        if (pathEl) pathEl.textContent = (frame && frame.path) || "";
+        return;
+      }
+      const key = (frame.path || "") + "|" + (frame.mtime || frame.ts || "");
+      const curve = frame.curve || null;
+      const sh = (frame.shape || []).join("×");
+      const cx = curve && curve.center_xy ? curve.center_xy.join(",") : "—";
+      const g = curve && curve.guinier ? curve.guinier : null;
+      meta.textContent =
+        `status=${frame.status || "ok"}  shape=${sh || "—"}  center=(${cx}` +
+        `${curve && curve.center_source ? "/" + curve.center_source : ""})  ` +
+        `x=${curve ? (curve.x_kind || "—") : "—"}  n=${curve && curve.x ? curve.x.length : 0}  ` +
+        `∫I=${curve ? dash(curve.integral) : "—"}` +
+        (g && g.Rg != null ? `  Rg≈${g.Rg}` : "") +
+        (g && g.I0 != null ? `  I0≈${g.I0}` : "") +
+        (curve && curve.background ? "  −bg" : "") +
+        (curve && curve.subtract && curve.subtract.scale != null ? ("  scale=" + curve.subtract.scale) : "") +
+        (frame.ts ? ("  @" + new Date(frame.ts * 1000).toLocaleTimeString()) : "");
+      const bits = [];
+      if (frame.path) bits.push(frame.path);
+      if (frame.nfs_path && frame.nfs_path !== frame.path) bits.push("nfs: " + frame.nfs_path);
+      pathEl.textContent = bits.join("  |  ");
+      // styleVersion bumps force redraw after HTML/plot-scale changes
+      const styleVersion = "linq-v6";
+      const drawKey = key + "|" + styleVersion + "|" + ((curve && curve.series) ? curve.series.length : 0);
+      if (drawKey === lastSaxsKey) return;
+      lastSaxsKey = drawKey;
+      renderSaxsCurve(curve);
+      const url = (frame.thumb_png_b64 ? ("data:image/png;base64," + frame.thumb_png_b64) : "") || frame.thumb_url || "";
+      if (!url) { clearSaxsCanvas("saxsThumb", "2D —"); return; }
+      const img = new Image();
+      img.onload = () => paintSaxsThumb(img);
+      img.onerror = () => clearSaxsCanvas("saxsThumb", "2D fail");
+      img.src = url;
+    }
+
+    function applyState(st) {
+      $("conn").textContent = st.ok ? "hub live" : "hub down";
+      $("conn").className = "pill " + (st.ok ? "on" : "off");
+      $("ts").textContent = "ts " + (st.ts ? new Date(st.ts * 1000).toLocaleTimeString() : "—");
+      $("msg").textContent = st.message || "—";
+      const hasOcean = !!st.ocean || !!st.spectrum;
+      $("oceanPill").textContent = hasOcean ? "ocean on" : "ocean off";
+      $("oceanPill").className = "pill " + (hasOcean ? "on" : "off");
+      const hasSaxs = !!st.pilatus || !!(st.saxs && (st.saxs.curve || st.saxs.thumb_png_b64 || st.saxs.thumb_url));
+      $("saxsPill").textContent = hasSaxs ? "saxs on" : "saxs off";
+      $("saxsPill").className = "pill " + (hasSaxs ? "on" : "off");
+      renderHeads(st.heads || {});
+      renderSpectrum(st.spectrum);
+      renderSaxs(st.saxs);
+      // Preserve in-progress edits: only refresh budget table if inputs not focused
+      const active = document.activeElement;
+      const editing = active && active.classList && active.classList.contains("cap");
+      if (!editing) renderBudget(st.budget || {});
+      const se = $("specErr");
+      if (se) se.textContent = st.spectrum_error || "";
+      const xe = $("saxsErr");
+      if (xe) xe.textContent = st.saxs_error || (st.saxs && st.saxs.error) || "";
+    }
+
+    function connectSSE() {
+      const es = new EventSource("/api/stream");
+      es.onmessage = (ev) => {
+        try { applyState(JSON.parse(ev.data)); } catch (e) { console.warn(e); }
+      };
+      es.onerror = () => {
+        $("conn").textContent = "SSE reconnect…";
+        $("conn").className = "pill off";
+        es.close();
+        setTimeout(connectSSE, 1500);
+      };
+    }
+
+    async function cmd(name, extra) {
+      const body = Object.assign({ cmd: name }, extra || {});
+      const r = await fetch("/api/cmd", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      return r.json();
+    }
+
+    $("btnCloseA").onclick = () => cmd("valves_close", { role: "A" });
+    $("btnCloseB").onclick = () => cmd("valves_close", { role: "B" });
+    $("btnCloseAll").onclick = () => cmd("valves_close", { role: "all" });
+
+    $("btnBudgetApply").onclick = async () => {
+      const inputs = budgetEl.querySelectorAll("input.cap");
+      const budget_ml = {};
+      inputs.forEach((inp) => {
+        const name = inp.getAttribute("data-name");
+        const v = inp.value.trim();
+        budget_ml[name] = v === "" ? null : Number(v);
+      });
+      $("budgetMsg").textContent = "сохраняю…";
+      try {
+        const j = await cmd("budget_set", { budget_ml });
+        if (!j.ok) {
+          $("budgetMsg").textContent = j.error || "ошибка";
+          $("budgetMsg").className = "err";
+          return;
+        }
+        $("budgetMsg").textContent = "лимиты применены";
+        $("budgetMsg").className = "meta";
+        if (j.result) renderBudget(j.result);
+      } catch (e) {
+        $("budgetMsg").textContent = String(e);
+        $("budgetMsg").className = "err";
+      }
+    };
+
+    connectSSE();
+    setInterval(async () => {
+      try {
+        const r = await fetch("/api/state");
+        applyState(await r.json());
+      } catch (_) {}
+    }, 2000);
+  </script>
+</body>
+</html>
