@@ -9,6 +9,7 @@
 | [`mf_software/`](mf_software/) | Основной lab-код: DeviceOwner / supervisor, closed-loop, ноутбуки |
 | [`portable/`](portable/) | Портативная сборка (свой Python на флешке), скрипты USB |
 | [`silver/`](silver/) | Оптимизация серебра (λ + FWHM): обработка, данные кампании, спектры, фигуры |
+| [`chip/`](chip/) | STL микрофлюидного чипа (`Zag008x2.stl`) + описание из статьи |
 
 Каждая папка имеет свой `README.md`.
 
@@ -34,6 +35,12 @@ cd silver
 :: см. silver/README.md
 :: код цели живёт в mf_software/closed_loop/objective.py (TargetSpec)
 :: данные кампании — в silver/data/
+```
+
+**Чип (STL):**
+```bat
+cd chip
+:: Zag008x2.stl — DLP chip; см. chip/README.md
 ```
 
 ## Что не лежит в git
