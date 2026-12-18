@@ -1,0 +1,6 @@
+fig1_convergence — unique index vs match score (I=1.2), IHS then BO, best-so-far
+fig2_best_spectrum — UV–Vis mean spectrum of best unique point
+fig3_composition — KOH vs CTAB, color = match score
+fig4_spectral_space — λ_max vs peak absorbance, color = score
+fig4b_fwhm_space — FWHM vs peak absorbance (adaptive zoom on cluster)
+fig5_top5_spectra — top-3 unique spectra by score

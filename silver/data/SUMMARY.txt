@@ -1,0 +1,4 @@
+Unique-only, I_target=1.2
+N=44  IHS=12  BO=32
+best unique #38 (raw n=68)  y=0.958118
+Ag=5.8428 ASC=5.8428 KOH=7.8323 CTAB=20.4821

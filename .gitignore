@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+mf_heads.json
+**/scans/*
+!**/scans/.gitkeep
+**/campaign_runs/*
+!**/campaign_runs/.gitkeep
+**/logs/*
+!**/logs/.gitkeep
+portable/portable/MF/runtime/
+portable/**/runtime/
+**/*_pack.tar.gz

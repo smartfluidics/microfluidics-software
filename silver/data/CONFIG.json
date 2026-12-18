@@ -1,0 +1,92 @@
+{
+  "campaign": {
+    "dir": "campaign_runs",
+    "n_init_IHS": 30,
+    "maximize": true,
+    "stop": {
+      "max_points": 80,
+      "n_no_improve": 999,
+      "eps": 0.001,
+      "target_y": 0.95,
+      "target_tol": 0.0
+    },
+    "fill_speed_uL_s": 100.0,
+    "synth_time_s": 70.0,
+    "total_flow_uL_min": 40.0
+  },
+  "chemistry": {
+    "reagents": {
+      "Ag": 0,
+      "ASC": 1,
+      "KOH": 2,
+      "CTAB": 3
+    },
+    "always_on": [
+      "Ag",
+      "ASC"
+    ],
+    "ratios": {
+      "Ag": 1,
+      "ASC": 1
+    },
+    "min_fraction_if_on": 0.1,
+    "bounds_uL_min": {
+      "Ag": [
+        4,
+        28
+      ],
+      "ASC": [
+        4,
+        28
+      ],
+      "KOH": [
+        0,
+        28
+      ],
+      "CTAB": [
+        0,
+        28
+      ]
+    },
+    "note": "Ag:ASC fixed 1:1; Ag+ASC+KOH+CTAB = 40"
+  },
+  "objective_live_and_rescored_I1p2": {
+    "mode": "target",
+    "window_nm": [
+      340.0,
+      750.0
+    ],
+    "match_success": 0.95,
+    "TargetSpec": {
+      "lambda_nm": 411.0,
+      "lambda_tol_nm": 2.0,
+      "intensity": 1.2,
+      "intensity_tol": 0.15,
+      "intensity_at": "peak",
+      "intensity_min": 0.9,
+      "fwhm": 70.0,
+      "fwhm_tol": 10.0,
+      "fwhm_max": 80.0,
+      "w_lambda": 1.5,
+      "w_intensity": 1.5,
+      "w_fwhm": 0.7
+    },
+    "soft_match": "exp(-0.5 * ((value-target)/tol)^2)",
+    "score": "weighted mean of active soft terms + gate soft terms",
+    "note_old_live_I": "Campaign originally ran with intensity=1.3; paper figures rescored at 1.2"
+  },
+  "bayes_GP_EI": {
+    "kernel": "RBF",
+    "lengthscale_scaled": 0.35,
+    "signal_var": 1.0,
+    "jitter": 0.01,
+    "X_scaling": "column (x-low)/(high-low) to ~[0,1]",
+    "y_scaling": "standardize train y (mean/std)",
+    "candidates_per_suggest": 4000,
+    "acquisition": "Expected Improvement (maximize)",
+    "EI_maximize": "z=(mu-y_best)/std; EI=(mu-y_best)*Phi(z)+std*phi(z)",
+    "dedupe": "train only on first measure of each unique recipe (drop replays)",
+    "novelty": "never suggest rounded-6 duplicate of seen X",
+    "worker": "subprocess closed_loop/_bayes_worker.py (numpy Cholesky, no sklearn)"
+  }
+}

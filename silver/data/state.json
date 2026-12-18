@@ -1,0 +1,3638 @@
+{
+  "points": [
+    {
+      "n": 1,
+      "x": {
+        "Ag": 12.218021386006985,
+        "ASC": 12.218021386006985,
+        "KOH": 10.822309849639039,
+        "CTAB": 4.741647378346992
+      },
+      "sample_path": "scans\\campaign\\exp_001.txt",
+      "background_path": "scans\\campaign\\exp_001_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_001.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.2593330807181533,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 397.433,
+        "intensity_max": 1.9888281250000017,
+        "fwhm": 95.16662437562434,
+        "match_score": 0.2593330807181533,
+        "intensity_at_lambda": 1.920543323863637,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.0007553510369051335,
+        "term_lambda": 1.0180762376292791e-10,
+        "term_intensity": 2.6348663177168338e-05,
+        "term_fwhm": 0.04213843909113423
+      },
+      "features": {
+        "y": 0.2593330807181533,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 397.433,
+          "intensity_max": 1.9888281250000017,
+          "fwhm": 95.16662437562434,
+          "match_score": 0.2593330807181533,
+          "intensity_at_lambda": 1.920543323863637,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.0007553510369051335,
+          "term_lambda": 1.0180762376292791e-10,
+          "term_intensity": 2.6348663177168338e-05,
+          "term_fwhm": 0.04213843909113423
+        }
+      }
+    },
+    {
+      "n": 2,
+      "x": {
+        "Ag": 7.800253390762038,
+        "ASC": 7.800253390762038,
+        "KOH": 10.468974534350608,
+        "CTAB": 13.930518684125316
+      },
+      "sample_path": "scans\\campaign\\exp_002.txt",
+      "background_path": "scans\\campaign\\exp_002_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_002.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.5618372972996828,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 406.861,
+        "intensity_max": 1.5760937499999992,
+        "fwhm": 73.29930755265076,
+        "match_score": 0.5618372972996828,
+        "intensity_at_lambda": 1.5622123579545457,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.11748846446304129,
+        "term_intensity": 0.18379207356581345,
+        "term_fwhm": 0.9470274957497813
+      },
+      "features": {
+        "y": 0.5618372972996828,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 406.861,
+          "intensity_max": 1.5760937499999992,
+          "fwhm": 73.29930755265076,
+          "match_score": 0.5618372972996828,
+          "intensity_at_lambda": 1.5622123579545457,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.11748846446304129,
+          "term_intensity": 0.18379207356581345,
+          "term_fwhm": 0.9470274957497813
+        }
+      }
+    },
+    {
+      "n": 3,
+      "x": {
+        "Ag": 12.218021386006985,
+        "ASC": 12.218021386006985,
+        "KOH": 10.822309849639039,
+        "CTAB": 4.741647378346992
+      },
+      "sample_path": "scans\\campaign\\exp_003.txt",
+      "background_path": "scans\\campaign\\exp_003_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_003.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.2592636587721761,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 397.433,
+        "intensity_max": 1.983085937500003,
+        "fwhm": 95.21961974551232,
+        "match_score": 0.2592636587721761,
+        "intensity_at_lambda": 1.897450284090909,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.0007182802193293008,
+        "term_lambda": 1.0180762376292791e-10,
+        "term_intensity": 3.138968987510572e-05,
+        "term_fwhm": 0.04157957987826383
+      },
+      "features": {
+        "y": 0.2592636587721761,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 397.433,
+          "intensity_max": 1.983085937500003,
+          "fwhm": 95.21961974551232,
+          "match_score": 0.2592636587721761,
+          "intensity_at_lambda": 1.897450284090909,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.0007182802193293008,
+          "term_lambda": 1.0180762376292791e-10,
+          "term_intensity": 3.138968987510572e-05,
+          "term_fwhm": 0.04157957987826383
+        }
+      }
+    },
+    {
+      "n": 4,
+      "x": {
+        "Ag": 7.800253390762038,
+        "ASC": 7.800253390762038,
+        "KOH": 10.468974534350608,
+        "CTAB": 13.930518684125316
+      },
+      "sample_path": "scans\\campaign\\exp_004.txt",
+      "background_path": "scans\\campaign\\exp_004_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_004.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.6225573870704044,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 1.5544921875000002,
+        "fwhm": 73.8660853521128,
+        "match_score": 0.6225573870704044,
+        "intensity_at_lambda": 1.5401562500000006,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.23710539733970562,
+        "term_fwhm": 0.9279911529048309
+      },
+      "features": {
+        "y": 0.6225573870704044,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 1.5544921875000002,
+          "fwhm": 73.8660853521128,
+          "match_score": 0.6225573870704044,
+          "intensity_at_lambda": 1.5401562500000006,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.23710539733970562,
+          "term_fwhm": 0.9279911529048309
+        }
+      }
+    },
+    {
+      "n": 5,
+      "x": {
+        "Ag": 14.792008599858326,
+        "ASC": 14.792008599858326,
+        "KOH": 5.375595891930229,
+        "CTAB": 5.040386908353117
+      },
+      "sample_path": "scans\\campaign\\exp_005.txt",
+      "background_path": "scans\\campaign\\exp_005_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_005.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.40729024220864946,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 419.144,
+        "intensity_max": 1.4514062499999985,
+        "fwhm": 105.31807967464641,
+        "match_score": 0.40729024220864946,
+        "intensity_at_lambda": 1.4259907670454555,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.9974165819893156e-09,
+        "term_lambda": 0.0002508659061587551,
+        "term_intensity": 0.6008446009738259,
+        "term_fwhm": 0.0019560390183762364
+      },
+      "features": {
+        "y": 0.40729024220864946,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 419.144,
+          "intensity_max": 1.4514062499999985,
+          "fwhm": 105.31807967464641,
+          "match_score": 0.40729024220864946,
+          "intensity_at_lambda": 1.4259907670454555,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.9974165819893156e-09,
+          "term_lambda": 0.0002508659061587551,
+          "term_intensity": 0.6008446009738259,
+          "term_fwhm": 0.0019560390183762364
+        }
+      }
+    },
+    {
+      "n": 6,
+      "x": {
+        "Ag": 11.542919104473283,
+        "ASC": 11.542919104473283,
+        "KOH": 6.9844749250196765,
+        "CTAB": 9.929686866033755
+      },
+      "sample_path": "scans\\campaign\\exp_006.txt",
+      "background_path": "scans\\campaign\\exp_006_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_006.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.004085755680516946,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 422.746,
+        "intensity_max": 0.7680078125000012,
+        "fwhm": 106.18685905870433,
+        "match_score": 0.004085755680516946,
+        "intensity_at_lambda": 0.7385937499999997,
+        "term_gate_Imin": 0.013545336264376524,
+        "term_gate_fwhm": 4.933821426078447e-10,
+        "term_lambda": 3.2369005253084036e-08,
+        "term_intensity": 0.0018561747381190118,
+        "term_fwhm": 0.0014337758749018504
+      },
+      "features": {
+        "y": 0.004085755680516946,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 422.746,
+          "intensity_max": 0.7680078125000012,
+          "fwhm": 106.18685905870433,
+          "match_score": 0.004085755680516946,
+          "intensity_at_lambda": 0.7385937499999997,
+          "term_gate_Imin": 0.013545336264376524,
+          "term_gate_fwhm": 4.933821426078447e-10,
+          "term_lambda": 3.2369005253084036e-08,
+          "term_intensity": 0.0018561747381190118,
+          "term_fwhm": 0.0014337758749018504
+        }
+      }
+    },
+    {
+      "n": 7,
+      "x": {
+        "Ag": 9.72092413573785,
+        "ASC": 9.72092413573785,
+        "KOH": 13.968075845832972,
+        "CTAB": 6.590075882691331
+      },
+      "sample_path": "scans\\campaign\\exp_007.txt",
+      "background_path": "scans\\campaign\\exp_007_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_007.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.43300199573424014,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 402.876,
+        "intensity_max": 1.8383984375000015,
+        "fwhm": 81.10167283360119,
+        "match_score": 0.43300199573424014,
+        "intensity_at_lambda": 1.7777911931818169,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.9627826488770733,
+        "term_lambda": 0.00026127893626389377,
+        "term_intensity": 0.001593823392288733,
+        "term_fwhm": 0.5399732387503381
+      },
+      "features": {
+        "y": 0.43300199573424014,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 402.876,
+          "intensity_max": 1.8383984375000015,
+          "fwhm": 81.10167283360119,
+          "match_score": 0.43300199573424014,
+          "intensity_at_lambda": 1.7777911931818169,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.9627826488770733,
+          "term_lambda": 0.00026127893626389377,
+          "term_intensity": 0.001593823392288733,
+          "term_fwhm": 0.5399732387503381
+        }
+      }
+    },
+    {
+      "n": 8,
+      "x": {
+        "Ag": 11.975762863638378,
+        "ASC": 11.975762863638378,
+        "KOH": 6.993072935632106,
+        "CTAB": 9.05540133709114
+      },
+      "sample_path": "scans\\campaign\\exp_008.txt",
+      "background_path": "scans\\campaign\\exp_008_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_008.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.026044785438004273,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 424.186,
+        "intensity_max": 0.8030078125000023,
+        "fwhm": 108.2104318918918,
+        "match_score": 0.026044785438004273,
+        "intensity_at_lambda": 0.7675852272727279,
+        "term_gate_Imin": 0.0979953095473758,
+        "term_gate_fwhm": 1.5821685605878844e-11,
+        "term_lambda": 3.6401556071083804e-10,
+        "term_intensity": 0.004132319857789468,
+        "term_fwhm": 0.0006754134562554202
+      },
+      "features": {
+        "y": 0.026044785438004273,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 424.186,
+          "intensity_max": 0.8030078125000023,
+          "fwhm": 108.2104318918918,
+          "match_score": 0.026044785438004273,
+          "intensity_at_lambda": 0.7675852272727279,
+          "term_gate_Imin": 0.0979953095473758,
+          "term_gate_fwhm": 1.5821685605878844e-11,
+          "term_lambda": 3.6401556071083804e-10,
+          "term_intensity": 0.004132319857789468,
+          "term_fwhm": 0.0006754134562554202
+        }
+      }
+    },
+    {
+      "n": 9,
+      "x": {
+        "Ag": 12.218021386006985,
+        "ASC": 12.218021386006985,
+        "KOH": 10.822309849639039,
+        "CTAB": 4.741647378346992
+      },
+      "sample_path": "scans\\campaign\\exp_009.txt",
+      "background_path": "scans\\campaign\\exp_009_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_009.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.25926649089166653,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 394.526,
+        "intensity_max": 1.9739843750000003,
+        "fwhm": 95.21938462462339,
+        "match_score": 0.25926649089166653,
+        "intensity_at_lambda": 1.904321732954545,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.0007184408816931359,
+        "term_lambda": 1.8490867987303738e-15,
+        "term_intensity": 4.130387766991369e-05,
+        "term_fwhm": 0.04158204546734248
+      },
+      "features": {
+        "y": 0.25926649089166653,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 394.526,
+          "intensity_max": 1.9739843750000003,
+          "fwhm": 95.21938462462339,
+          "match_score": 0.25926649089166653,
+          "intensity_at_lambda": 1.904321732954545,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.0007184408816931359,
+          "term_lambda": 1.8490867987303738e-15,
+          "term_intensity": 4.130387766991369e-05,
+          "term_fwhm": 0.04158204546734248
+        }
+      }
+    },
+    {
+      "n": 10,
+      "x": {
+        "Ag": 7.800253390762038,
+        "ASC": 7.800253390762038,
+        "KOH": 10.468974534350608,
+        "CTAB": 13.930518684125316
+      },
+      "sample_path": "scans\\campaign\\exp_010.txt",
+      "background_path": "scans\\campaign\\exp_010_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_010.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.6110515827885744,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 1.5685937499999985,
+        "fwhm": 74.39768229114316,
+        "match_score": 0.6110515827885744,
+        "intensity_at_lambda": 1.5509339488636373,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.20125773164442415,
+        "term_fwhm": 0.9078300861621522
+      },
+      "features": {
+        "y": 0.6110515827885744,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 1.5685937499999985,
+          "fwhm": 74.39768229114316,
+          "match_score": 0.6110515827885744,
+          "intensity_at_lambda": 1.5509339488636373,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.20125773164442415,
+          "term_fwhm": 0.9078300861621522
+        }
+      }
+    },
+    {
+      "n": 11,
+      "x": {
+        "Ag": 14.792008599858326,
+        "ASC": 14.792008599858326,
+        "KOH": 5.375595891930229,
+        "CTAB": 5.040386908353117
+      },
+      "sample_path": "scans\\campaign\\exp_011.txt",
+      "background_path": "scans\\campaign\\exp_011_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_011.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.3993872598398748,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 414.453,
+        "intensity_max": 1.5190624999999982,
+        "fwhm": 104.0892344961241,
+        "match_score": 0.3993872598398748,
+        "intensity_at_lambda": 1.4985369318181825,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.331864929121709e-08,
+        "term_lambda": 0.2252822710619391,
+        "term_intensity": 0.34424267486291243,
+        "term_fwhm": 0.002996292635613477
+      },
+      "features": {
+        "y": 0.3993872598398748,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 414.453,
+          "intensity_max": 1.5190624999999982,
+          "fwhm": 104.0892344961241,
+          "match_score": 0.3993872598398748,
+          "intensity_at_lambda": 1.4985369318181825,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.331864929121709e-08,
+          "term_lambda": 0.2252822710619391,
+          "term_intensity": 0.34424267486291243,
+          "term_fwhm": 0.002996292635613477
+        }
+      }
+    },
+    {
+      "n": 12,
+      "x": {
+        "Ag": 11.542919104473283,
+        "ASC": 11.542919104473283,
+        "KOH": 6.9844749250196765,
+        "CTAB": 9.929686866033755
+      },
+      "sample_path": "scans\\campaign\\exp_012.txt",
+      "background_path": "scans\\campaign\\exp_012_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_012.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.0006374330257734518,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 424.546,
+        "intensity_max": 0.7008984374999983,
+        "fwhm": 102.86371449095031,
+        "match_score": 0.0006374330257734518,
+        "intensity_at_lambda": 0.6708877840909083,
+        "term_gate_Imin": 5.612058110294521e-05,
+        "term_gate_fwhm": 8.042666913412258e-08,
+        "term_lambda": 1.0931751353052469e-10,
+        "term_intensity": 0.00034359064171181277,
+        "term_fwhm": 0.004516045078852236
+      },
+      "features": {
+        "y": 0.0006374330257734518,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 424.546,
+          "intensity_max": 0.7008984374999983,
+          "fwhm": 102.86371449095031,
+          "match_score": 0.0006374330257734518,
+          "intensity_at_lambda": 0.6708877840909083,
+          "term_gate_Imin": 5.612058110294521e-05,
+          "term_gate_fwhm": 8.042666913412258e-08,
+          "term_lambda": 1.0931751353052469e-10,
+          "term_intensity": 0.00034359064171181277,
+          "term_fwhm": 0.004516045078852236
+        }
+      }
+    },
+    {
+      "n": 13,
+      "x": {
+        "Ag": 9.72092413573785,
+        "ASC": 9.72092413573785,
+        "KOH": 13.968075845832972,
+        "CTAB": 6.590075882691331
+      },
+      "sample_path": "scans\\campaign\\exp_013.txt",
+      "background_path": "scans\\campaign\\exp_013_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_013.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.33391438001750223,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 397.433,
+        "intensity_max": 1.8200390624999987,
+        "fwhm": 85.62925620560742,
+        "match_score": 0.33391438001750223,
+        "intensity_at_lambda": 1.7581392045454542,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.3714777088810512,
+        "term_lambda": 1.0180762376292791e-10,
+        "term_intensity": 0.0024545994188141435,
+        "term_fwhm": 0.2948264951508495
+      },
+      "features": {
+        "y": 0.33391438001750223,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 397.433,
+          "intensity_max": 1.8200390624999987,
+          "fwhm": 85.62925620560742,
+          "match_score": 0.33391438001750223,
+          "intensity_at_lambda": 1.7581392045454542,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.3714777088810512,
+          "term_lambda": 1.0180762376292791e-10,
+          "term_intensity": 0.0024545994188141435,
+          "term_fwhm": 0.2948264951508495
+        }
+      }
+    },
+    {
+      "n": 14,
+      "x": {
+        "Ag": 11.975762863638378,
+        "ASC": 11.975762863638378,
+        "KOH": 6.993072935632106,
+        "CTAB": 9.05540133709114
+      },
+      "sample_path": "scans\\campaign\\exp_014.txt",
+      "background_path": "scans\\campaign\\exp_014_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_014.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.25601826472489475,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 430.297,
+        "intensity_max": 1.773398437499998,
+        "fwhm": 110.42340750459147,
+        "match_score": 0.25601826472489475,
+        "intensity_at_lambda": 1.7050461647727273,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 2.7431717611096503e-13,
+        "term_lambda": 6.095256391211572e-21,
+        "term_intensity": 0.006873133762173685,
+        "term_fwhm": 0.00028294461918095004
+      },
+      "features": {
+        "y": 0.25601826472489475,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 430.297,
+          "intensity_max": 1.773398437499998,
+          "fwhm": 110.42340750459147,
+          "match_score": 0.25601826472489475,
+          "intensity_at_lambda": 1.7050461647727273,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 2.7431717611096503e-13,
+          "term_lambda": 6.095256391211572e-21,
+          "term_intensity": 0.006873133762173685,
+          "term_fwhm": 0.00028294461918095004
+        }
+      }
+    },
+    {
+      "n": 15,
+      "x": {
+        "Ag": 8.472284455985573,
+        "ASC": 8.472284455985573,
+        "KOH": 23.055431088028854,
+        "CTAB": 0.0
+      },
+      "sample_path": "scans\\campaign\\exp_015.txt",
+      "background_path": "scans\\campaign\\exp_015_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_015.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.2776589077991455,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 399.611,
+        "intensity_max": 0.9724218749999987,
+        "fwhm": 136.89730718954246,
+        "match_score": 0.2776589077991455,
+        "intensity_at_lambda": 0.9486541193181798,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.1595217925589293e-44,
+        "term_lambda": 9.088552176149664e-08,
+        "term_intensity": 0.09212494636842751,
+        "term_fwhm": 1.9147793305046203e-10
+      },
+      "features": {
+        "y": 0.2776589077991455,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 399.611,
+          "intensity_max": 0.9724218749999987,
+          "fwhm": 136.89730718954246,
+          "match_score": 0.2776589077991455,
+          "intensity_at_lambda": 0.9486541193181798,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.1595217925589293e-44,
+          "term_lambda": 9.088552176149664e-08,
+          "term_intensity": 0.09212494636842751,
+          "term_fwhm": 1.9147793305046203e-10
+        }
+      }
+    },
+    {
+      "n": 16,
+      "x": {
+        "Ag": 7.9198512943233315,
+        "ASC": 7.9198512943233315,
+        "KOH": 18.8344500856655,
+        "CTAB": 5.325847325687834
+      },
+      "sample_path": "scans\\campaign\\exp_016.txt",
+      "background_path": "scans\\campaign\\exp_016_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_016.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.4378464268361154,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 1.5055078124999994,
+        "fwhm": 95.34436078842128,
+        "match_score": 0.4378464268361154,
+        "intensity_at_lambda": 1.4766051136363656,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.000637603462384301,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.39120586229268806,
+        "term_fwhm": 0.0402887454256193
+      },
+      "features": {
+        "y": 0.4378464268361154,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 1.5055078124999994,
+          "fwhm": 95.34436078842128,
+          "match_score": 0.4378464268361154,
+          "intensity_at_lambda": 1.4766051136363656,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.000637603462384301,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.39120586229268806,
+          "term_fwhm": 0.0402887454256193
+        }
+      }
+    },
+    {
+      "n": 17,
+      "x": {
+        "Ag": 9.718843549837926,
+        "ASC": 9.718843549837926,
+        "KOH": 8.675253267912252,
+        "CTAB": 11.887059632411894
+      },
+      "sample_path": "scans\\campaign\\exp_017.txt",
+      "background_path": "scans\\campaign\\exp_017_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_017.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.3538141733129294,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 1.7280468750000029,
+        "fwhm": 90.9648216824803,
+        "match_score": 0.3538141733129294,
+        "intensity_at_lambda": 1.7094637784090907,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.023351277650022678,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.017049280576826104,
+        "term_fwhm": 0.11106732379083178
+      },
+      "features": {
+        "y": 0.3538141733129294,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 1.7280468750000029,
+          "fwhm": 90.9648216824803,
+          "match_score": 0.3538141733129294,
+          "intensity_at_lambda": 1.7094637784090907,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.023351277650022678,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.017049280576826104,
+          "term_fwhm": 0.11106732379083178
+        }
+      }
+    },
+    {
+      "n": 18,
+      "x": {
+        "Ag": 10.355288921894305,
+        "ASC": 10.355288921894305,
+        "KOH": 6.663920730992876,
+        "CTAB": 12.625501425218513
+      },
+      "sample_path": "scans\\campaign\\exp_018.txt",
+      "background_path": "scans\\campaign\\exp_018_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_018.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.0012624717232479418,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 423.466,
+        "intensity_max": 0.5743749999999975,
+        "fwhm": 100.14968807692333,
+        "match_score": 0.0012624717232479418,
+        "intensity_at_lambda": 0.5491903409090911,
+        "term_gate_Imin": 4.26468836276776e-12,
+        "term_gate_fwhm": 3.0885454689063e-06,
+        "term_lambda": 3.6624097666457776e-09,
+        "term_intensity": 8.28798961884776e-06,
+        "term_fwhm": 0.010619976715563813
+      },
+      "features": {
+        "y": 0.0012624717232479418,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 423.466,
+          "intensity_max": 0.5743749999999975,
+          "fwhm": 100.14968807692333,
+          "match_score": 0.0012624717232479418,
+          "intensity_at_lambda": 0.5491903409090911,
+          "term_gate_Imin": 4.26468836276776e-12,
+          "term_gate_fwhm": 3.0885454689063e-06,
+          "term_lambda": 3.6624097666457776e-09,
+          "term_intensity": 8.28798961884776e-06,
+          "term_fwhm": 0.010619976715563813
+        }
+      }
+    },
+    {
+      "n": 19,
+      "x": {
+        "Ag": 6.196394025046189,
+        "ASC": 6.196394025046189,
+        "KOH": 9.658015659851182,
+        "CTAB": 17.949196290056438
+      },
+      "sample_path": "scans\\campaign\\exp_019.txt",
+      "background_path": "scans\\campaign\\exp_019_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_019.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.7542746881081939,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 406.137,
+        "intensity_max": 1.3125781250000006,
+        "fwhm": 72.55893348035283,
+        "match_score": 0.7542746881081939,
+        "intensity_at_lambda": 1.298330965909093,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.05202160712870927,
+        "term_intensity": 0.9964904124162948,
+        "term_fwhm": 0.9677894721726256
+      },
+      "features": {
+        "y": 0.7542746881081939,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 406.137,
+          "intensity_max": 1.3125781250000006,
+          "fwhm": 72.55893348035283,
+          "match_score": 0.7542746881081939,
+          "intensity_at_lambda": 1.298330965909093,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.05202160712870927,
+          "term_intensity": 0.9964904124162948,
+          "term_fwhm": 0.9677894721726256
+        }
+      }
+    },
+    {
+      "n": 20,
+      "x": {
+        "Ag": 10.83874485313604,
+        "ASC": 10.83874485313604,
+        "KOH": 11.281505356157414,
+        "CTAB": 7.041004937570503
+      },
+      "sample_path": "scans\\campaign\\exp_020.txt",
+      "background_path": "scans\\campaign\\exp_020_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_020.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.26669392167288836,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 397.433,
+        "intensity_max": 1.8768750000000007,
+        "fwhm": 91.87201029646718,
+        "match_score": 0.26669392167288836,
+        "intensity_at_lambda": 1.8289666193181815,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.012221975953574174,
+        "term_lambda": 1.0180762376292791e-10,
+        "term_intensity": 0.0006141833775582968,
+        "term_fwhm": 0.09145354211927226
+      },
+      "features": {
+        "y": 0.26669392167288836,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 397.433,
+          "intensity_max": 1.8768750000000007,
+          "fwhm": 91.87201029646718,
+          "match_score": 0.26669392167288836,
+          "intensity_at_lambda": 1.8289666193181815,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.012221975953574174,
+          "term_lambda": 1.0180762376292791e-10,
+          "term_intensity": 0.0006141833775582968,
+          "term_fwhm": 0.09145354211927226
+        }
+      }
+    },
+    {
+      "n": 21,
+      "x": {
+        "Ag": 12.218021386006985,
+        "ASC": 12.218021386006985,
+        "KOH": 10.822309849639039,
+        "CTAB": 4.741647378346992
+      },
+      "sample_path": "scans\\campaign\\exp_021.txt",
+      "background_path": "scans\\campaign\\exp_021_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_021.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.25548066831801314,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 397.433,
+        "intensity_max": 1.9572265625000027,
+        "fwhm": 100.24077678571393,
+        "match_score": 0.25548066831801314,
+        "intensity_at_lambda": 1.9075106534090904,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 2.7531009791927235e-06,
+        "term_lambda": 1.0180762376292791e-10,
+        "term_intensity": 6.78089228866577e-05,
+        "term_fwhm": 0.010331860526501003
+      },
+      "features": {
+        "y": 0.25548066831801314,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 397.433,
+          "intensity_max": 1.9572265625000027,
+          "fwhm": 100.24077678571393,
+          "match_score": 0.25548066831801314,
+          "intensity_at_lambda": 1.9075106534090904,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 2.7531009791927235e-06,
+          "term_lambda": 1.0180762376292791e-10,
+          "term_intensity": 6.78089228866577e-05,
+          "term_fwhm": 0.010331860526501003
+        }
+      }
+    },
+    {
+      "n": 22,
+      "x": {
+        "Ag": 7.800253390762038,
+        "ASC": 7.800253390762038,
+        "KOH": 10.468974534350608,
+        "CTAB": 13.930518684125316
+      },
+      "sample_path": "scans\\campaign\\exp_022.txt",
+      "background_path": "scans\\campaign\\exp_022_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_022.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.5830572890515073,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 1.585898437500001,
+        "fwhm": 77.50257345099538,
+        "match_score": 0.5830572890515073,
+        "intensity_at_lambda": 1.5681463068181813,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.16261039632282875,
+        "term_fwhm": 0.7546939003531482
+      },
+      "features": {
+        "y": 0.5830572890515073,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 1.585898437500001,
+          "fwhm": 77.50257345099538,
+          "match_score": 0.5830572890515073,
+          "intensity_at_lambda": 1.5681463068181813,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.16261039632282875,
+          "term_fwhm": 0.7546939003531482
+        }
+      }
+    },
+    {
+      "n": 23,
+      "x": {
+        "Ag": 14.792008599858326,
+        "ASC": 14.792008599858326,
+        "KOH": 5.375595891930229,
+        "CTAB": 5.040386908353117
+      },
+      "sample_path": "scans\\campaign\\exp_023.txt",
+      "background_path": "scans\\campaign\\exp_023_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_023.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.5078815317409324,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 419.144,
+        "intensity_max": 1.2890234375000016,
+        "fwhm": 111.35126720542883,
+        "match_score": 0.5078815317409324,
+        "intensity_at_lambda": 1.2583061079545441,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 4.574535649036858e-14,
+        "term_lambda": 0.0002508659061587551,
+        "term_intensity": 0.9973261383904637,
+        "term_fwhm": 0.0001936154664792058
+      },
+      "features": {
+        "y": 0.5078815317409324,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 419.144,
+          "intensity_max": 1.2890234375000016,
+          "fwhm": 111.35126720542883,
+          "match_score": 0.5078815317409324,
+          "intensity_at_lambda": 1.2583061079545441,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 4.574535649036858e-14,
+          "term_lambda": 0.0002508659061587551,
+          "term_intensity": 0.9973261383904637,
+          "term_fwhm": 0.0001936154664792058
+        }
+      }
+    },
+    {
+      "n": 24,
+      "x": {
+        "Ag": 11.542919104473283,
+        "ASC": 11.542919104473283,
+        "KOH": 6.9844749250196765,
+        "CTAB": 9.929686866033755
+      },
+      "sample_path": "scans\\campaign\\exp_024.txt",
+      "background_path": "scans\\campaign\\exp_024_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_024.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.4260616270318208,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 417.701,
+        "intensity_max": 1.1652343749999998,
+        "fwhm": 100.63476435709532,
+        "match_score": 0.4260616270318208,
+        "intensity_at_lambda": 1.127801846590907,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.6643983065754165e-06,
+        "term_lambda": 0.003650375919672078,
+        "term_intensity": 0.6679145914684081,
+        "term_fwhm": 0.009164261895440142
+      },
+      "features": {
+        "y": 0.4260616270318208,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 417.701,
+          "intensity_max": 1.1652343749999998,
+          "fwhm": 100.63476435709532,
+          "match_score": 0.4260616270318208,
+          "intensity_at_lambda": 1.127801846590907,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.6643983065754165e-06,
+          "term_lambda": 0.003650375919672078,
+          "term_intensity": 0.6679145914684081,
+          "term_fwhm": 0.009164261895440142
+        }
+      }
+    },
+    {
+      "n": 25,
+      "x": {
+        "Ag": 9.72092413573785,
+        "ASC": 9.72092413573785,
+        "KOH": 13.968075845832972,
+        "CTAB": 6.590075882691331
+      },
+      "sample_path": "scans\\campaign\\exp_025.txt",
+      "background_path": "scans\\campaign\\exp_025_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_025.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.3192137489103961,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 403.238,
+        "intensity_max": 1.7973046874999976,
+        "fwhm": 86.4059361814347,
+        "match_score": 0.3192137489103961,
+        "intensity_at_lambda": 1.7507137784090914,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.27737758624551384,
+        "term_lambda": 0.0005361586242019476,
+        "term_intensity": 0.004103885134354308,
+        "term_fwhm": 0.26033820365948984
+      },
+      "features": {
+        "y": 0.3192137489103961,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 403.238,
+          "intensity_max": 1.7973046874999976,
+          "fwhm": 86.4059361814347,
+          "match_score": 0.3192137489103961,
+          "intensity_at_lambda": 1.7507137784090914,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.27737758624551384,
+          "term_lambda": 0.0005361586242019476,
+          "term_intensity": 0.004103885134354308,
+          "term_fwhm": 0.26033820365948984
+        }
+      }
+    },
+    {
+      "n": 26,
+      "x": {
+        "Ag": 11.975762863638378,
+        "ASC": 11.975762863638378,
+        "KOH": 6.993072935632106,
+        "CTAB": 9.05540133709114
+      },
+      "sample_path": "scans\\campaign\\exp_026.txt",
+      "background_path": "scans\\campaign\\exp_026_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_026.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.0009973351236174386,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 419.144,
+        "intensity_max": 0.6691796874999986,
+        "fwhm": 101.25906349449224,
+        "match_score": 0.0009973351236174386,
+        "intensity_at_lambda": 0.6519921875000005,
+        "term_gate_Imin": 1.93565295759917e-06,
+        "term_gate_fwhm": 7.350199864060168e-07,
+        "term_lambda": 0.0002508659061587551,
+        "term_intensity": 0.00014439128253078577,
+        "term_fwhm": 0.0075542477898309915
+      },
+      "features": {
+        "y": 0.0009973351236174386,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 419.144,
+          "intensity_max": 0.6691796874999986,
+          "fwhm": 101.25906349449224,
+          "match_score": 0.0009973351236174386,
+          "intensity_at_lambda": 0.6519921875000005,
+          "term_gate_Imin": 1.93565295759917e-06,
+          "term_gate_fwhm": 7.350199864060168e-07,
+          "term_lambda": 0.0002508659061587551,
+          "term_intensity": 0.00014439128253078577,
+          "term_fwhm": 0.0075542477898309915
+        }
+      }
+    },
+    {
+      "n": 27,
+      "x": {
+        "Ag": 8.472284455985573,
+        "ASC": 8.472284455985573,
+        "KOH": 23.055431088028854,
+        "CTAB": 0.0
+      },
+      "sample_path": "scans\\campaign\\exp_027.txt",
+      "background_path": "scans\\campaign\\exp_027_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_027.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.00010645843213402046,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 402.513,
+        "intensity_max": 0.6922265624999984,
+        "fwhm": 161.1331423445692,
+        "match_score": 0.00010645843213402046,
+        "intensity_at_lambda": 0.677375710227274,
+        "term_gate_Imin": 2.3483554153072302e-05,
+        "term_gate_fwhm": 4.60352026103498e-90,
+        "term_lambda": 0.00012296065583766746,
+        "term_intensity": 0.000272292289736407,
+        "term_fwhm": 9.233780924328448e-19
+      },
+      "features": {
+        "y": 0.00010645843213402046,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 402.513,
+          "intensity_max": 0.6922265624999984,
+          "fwhm": 161.1331423445692,
+          "match_score": 0.00010645843213402046,
+          "intensity_at_lambda": 0.677375710227274,
+          "term_gate_Imin": 2.3483554153072302e-05,
+          "term_gate_fwhm": 4.60352026103498e-90,
+          "term_lambda": 0.00012296065583766746,
+          "term_intensity": 0.000272292289736407,
+          "term_fwhm": 9.233780924328448e-19
+        }
+      }
+    },
+    {
+      "n": 28,
+      "x": {
+        "Ag": 7.9198512943233315,
+        "ASC": 7.9198512943233315,
+        "KOH": 18.8344500856655,
+        "CTAB": 5.325847325687834
+      },
+      "sample_path": "scans\\campaign\\exp_028.txt",
+      "background_path": "scans\\campaign\\exp_028_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_028.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.3418298039333868,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 403.238,
+        "intensity_max": 1.540507812500002,
+        "fwhm": 90.71738924050635,
+        "match_score": 0.3418298039333868,
+        "intensity_at_lambda": 1.4809730113636375,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.027613485952139607,
+        "term_lambda": 0.0005361586242019476,
+        "term_intensity": 0.2765337518793598,
+        "term_fwhm": 0.11694505326448801
+      },
+      "features": {
+        "y": 0.3418298039333868,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 403.238,
+          "intensity_max": 1.540507812500002,
+          "fwhm": 90.71738924050635,
+          "match_score": 0.3418298039333868,
+          "intensity_at_lambda": 1.4809730113636375,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.027613485952139607,
+          "term_lambda": 0.0005361586242019476,
+          "term_intensity": 0.2765337518793598,
+          "term_fwhm": 0.11694505326448801
+        }
+      }
+    },
+    {
+      "n": 29,
+      "x": {
+        "Ag": 9.718843549837926,
+        "ASC": 9.718843549837926,
+        "KOH": 8.675253267912252,
+        "CTAB": 11.887059632411894
+      },
+      "sample_path": "scans\\campaign\\exp_029.txt",
+      "background_path": "scans\\campaign\\exp_029_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_029.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.4545925437870381,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 414.814,
+        "intensity_max": 1.4630078125000006,
+        "fwhm": 90.51188126888206,
+        "match_score": 0.4545925437870381,
+        "intensity_at_lambda": 1.4472123579545437,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.0316469344122398,
+        "term_lambda": 0.1622974526341042,
+        "term_intensity": 0.5540619248351231,
+        "term_fwhm": 0.12200584007302344
+      },
+      "features": {
+        "y": 0.4545925437870381,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 414.814,
+          "intensity_max": 1.4630078125000006,
+          "fwhm": 90.51188126888206,
+          "match_score": 0.4545925437870381,
+          "intensity_at_lambda": 1.4472123579545437,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.0316469344122398,
+          "term_lambda": 0.1622974526341042,
+          "term_intensity": 0.5540619248351231,
+          "term_fwhm": 0.12200584007302344
+        }
+      }
+    },
+    {
+      "n": 30,
+      "x": {
+        "Ag": 10.355288921894305,
+        "ASC": 10.355288921894305,
+        "KOH": 6.663920730992876,
+        "CTAB": 12.625501425218513
+      },
+      "sample_path": "scans\\campaign\\exp_030.txt",
+      "background_path": "scans\\campaign\\exp_030_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_030.csv",
+      "tube_index": null,
+      "phase": "ihs",
+      "y": 0.0007565522272405794,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 420.225,
+        "intensity_max": 0.6151171875000022,
+        "fwhm": 101.8539849759614,
+        "match_score": 0.0007565522272405794,
+        "intensity_at_lambda": 0.59327059659091,
+        "term_gate_Imin": 1.9821853458760116e-09,
+        "term_gate_fwhm": 3.297616869759928e-07,
+        "term_lambda": 2.3997086639631366e-05,
+        "term_intensity": 2.972105564491697e-05,
+        "term_fwhm": 0.006261210172619564
+      },
+      "features": {
+        "y": 0.0007565522272405794,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 420.225,
+          "intensity_max": 0.6151171875000022,
+          "fwhm": 101.8539849759614,
+          "match_score": 0.0007565522272405794,
+          "intensity_at_lambda": 0.59327059659091,
+          "term_gate_Imin": 1.9821853458760116e-09,
+          "term_gate_fwhm": 3.297616869759928e-07,
+          "term_lambda": 2.3997086639631366e-05,
+          "term_intensity": 2.972105564491697e-05,
+          "term_fwhm": 0.006261210172619564
+        }
+      }
+    },
+    {
+      "n": 31,
+      "x": {
+        "Ag": 6.196394025046189,
+        "ASC": 6.196394025046189,
+        "KOH": 9.658015659851182,
+        "CTAB": 17.949196290056438
+      },
+      "sample_path": "scans\\campaign\\exp_031.txt",
+      "background_path": "scans\\campaign\\exp_031_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_031.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.8384956618604801,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 408.308,
+        "intensity_max": 1.2642578124999986,
+        "fwhm": 72.2295243902438,
+        "match_score": 0.8384956618604801,
+        "intensity_at_lambda": 1.2599325284090892,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.404194937027607,
+        "term_intensity": 0.9720102035952847,
+        "term_fwhm": 0.975452420060708
+      },
+      "features": {
+        "y": 0.8384956618604801,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 408.308,
+          "intensity_max": 1.2642578124999986,
+          "fwhm": 72.2295243902438,
+          "match_score": 0.8384956618604801,
+          "intensity_at_lambda": 1.2599325284090892,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.404194937027607,
+          "term_intensity": 0.9720102035952847,
+          "term_fwhm": 0.975452420060708
+        }
+      }
+    },
+    {
+      "n": 32,
+      "x": {
+        "Ag": 10.83874485313604,
+        "ASC": 10.83874485313604,
+        "KOH": 11.281505356157414,
+        "CTAB": 7.041004937570503
+      },
+      "sample_path": "scans\\campaign\\exp_032.txt",
+      "background_path": "scans\\campaign\\exp_032_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_032.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.27392690030612765,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 397.433,
+        "intensity_max": 1.8890234374999992,
+        "fwhm": 90.27421682637174,
+        "match_score": 0.27392690030612765,
+        "intensity_at_lambda": 1.8339595170454546,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.036929840980299077,
+        "term_lambda": 1.0180762376292791e-10,
+        "term_intensity": 0.0004483353262543963,
+        "term_fwhm": 0.12806474282550115
+      },
+      "features": {
+        "y": 0.27392690030612765,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 397.433,
+          "intensity_max": 1.8890234374999992,
+          "fwhm": 90.27421682637174,
+          "match_score": 0.27392690030612765,
+          "intensity_at_lambda": 1.8339595170454546,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.036929840980299077,
+          "term_lambda": 1.0180762376292791e-10,
+          "term_intensity": 0.0004483353262543963,
+          "term_fwhm": 0.12806474282550115
+        }
+      }
+    },
+    {
+      "n": 33,
+      "x": {
+        "Ag": 7.500079398189358,
+        "ASC": 7.500079398189358,
+        "KOH": 8.936079123091833,
+        "CTAB": 16.06376208052945
+      },
+      "sample_path": "scans\\campaign\\exp_033.txt",
+      "background_path": "scans\\campaign\\exp_033_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_033.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.671444481827702,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 1.4606249999999987,
+        "fwhm": 79.44223076923078,
+        "match_score": 0.671444481827702,
+        "intensity_at_lambda": 1.4541690340909073,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.5636385995064673,
+        "term_fwhm": 0.6403255183589925
+      },
+      "features": {
+        "y": 0.671444481827702,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 1.4606249999999987,
+          "fwhm": 79.44223076923078,
+          "match_score": 0.671444481827702,
+          "intensity_at_lambda": 1.4541690340909073,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.5636385995064673,
+          "term_fwhm": 0.6403255183589925
+        }
+      }
+    },
+    {
+      "n": 34,
+      "x": {
+        "Ag": 13.371584461257685,
+        "ASC": 13.371584461257685,
+        "KOH": 7.9165138016701775,
+        "CTAB": 5.340317275814454
+      },
+      "sample_path": "scans\\campaign\\exp_034.txt",
+      "background_path": "scans\\campaign\\exp_034_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_034.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.254353141416993,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 430.297,
+        "intensity_max": 1.8917968749999998,
+        "fwhm": 113.34592678829233,
+        "match_score": 0.254353141416993,
+        "intensity_at_lambda": 1.8296697443181813,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 8.1083787862112445e-16,
+        "term_lambda": 6.095256391211572e-21,
+        "term_intensity": 0.00041686615399229385,
+        "term_fwhm": 8.31930418138119e-05
+      },
+      "features": {
+        "y": 0.254353141416993,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 430.297,
+          "intensity_max": 1.8917968749999998,
+          "fwhm": 113.34592678829233,
+          "match_score": 0.254353141416993,
+          "intensity_at_lambda": 1.8296697443181813,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 8.1083787862112445e-16,
+          "term_lambda": 6.095256391211572e-21,
+          "term_intensity": 0.00041686615399229385,
+          "term_fwhm": 8.31930418138119e-05
+        }
+      }
+    },
+    {
+      "n": 35,
+      "x": {
+        "Ag": 14.411537425059546,
+        "ASC": 14.411537425059546,
+        "KOH": 4.815594622790147,
+        "CTAB": 6.361330527090758
+      },
+      "sample_path": "scans\\campaign\\exp_035.txt",
+      "background_path": "scans\\campaign\\exp_035_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_035.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.26632507985479553,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 418.062,
+        "intensity_max": 0.9254687499999992,
+        "fwhm": 104.29704172267657,
+        "match_score": 0.26632507985479553,
+        "intensity_at_lambda": 0.902798295454545,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 9.727393205023294e-09,
+        "term_lambda": 0.001961628075056291,
+        "term_intensity": 0.04428131904686237,
+        "term_fwhm": 0.0027907766446295954
+      },
+      "features": {
+        "y": 0.26632507985479553,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 418.062,
+          "intensity_max": 0.9254687499999992,
+          "fwhm": 104.29704172267657,
+          "match_score": 0.26632507985479553,
+          "intensity_at_lambda": 0.902798295454545,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 9.727393205023294e-09,
+          "term_lambda": 0.001961628075056291,
+          "term_intensity": 0.04428131904686237,
+          "term_fwhm": 0.0027907766446295954
+        }
+      }
+    },
+    {
+      "n": 36,
+      "x": {
+        "Ag": 15.565280609935765,
+        "ASC": 15.565280609935765,
+        "KOH": 0.0,
+        "CTAB": 8.869438780128473
+      },
+      "sample_path": "scans\\campaign\\exp_036.txt",
+      "background_path": "scans\\campaign\\exp_036_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_036.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 1.23644321437038e-15,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 340.235,
+        "intensity_max": 0.08218749999999969,
+        "fwhm": 166.6236755548222,
+        "match_score": 1.23644321437038e-15,
+        "intensity_at_lambda": 0.01114346590909087,
+        "term_gate_Imin": 1.9080013615388514e-72,
+        "term_gate_fwhm": 1.4539267917572177e-102,
+        "term_lambda": 1.408453324557164e-272,
+        "term_intensity": 4.8633408218709175e-15,
+        "term_fwhm": 5.331398381411562e-21
+      },
+      "features": {
+        "y": 1.23644321437038e-15,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 340.235,
+          "intensity_max": 0.08218749999999969,
+          "fwhm": 166.6236755548222,
+          "match_score": 1.23644321437038e-15,
+          "intensity_at_lambda": 0.01114346590909087,
+          "term_gate_Imin": 1.9080013615388514e-72,
+          "term_gate_fwhm": 1.4539267917572177e-102,
+          "term_lambda": 1.408453324557164e-272,
+          "term_intensity": 4.8633408218709175e-15,
+          "term_fwhm": 5.331398381411562e-21
+        }
+      }
+    },
+    {
+      "n": 37,
+      "x": {
+        "Ag": 13.015994423518597,
+        "ASC": 13.015994423518597,
+        "KOH": 6.797922620184176,
+        "CTAB": 7.17008853277863
+      },
+      "sample_path": "scans\\campaign\\exp_037.txt",
+      "background_path": "scans\\campaign\\exp_037_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_037.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.0004410202879458658,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 424.906,
+        "intensity_max": 0.7298828124999981,
+        "fwhm": 109.1780464975846,
+        "match_score": 0.0004410202879458658,
+        "intensity_at_lambda": 0.6852663352272734,
+        "term_gate_Imin": 0.0007882905459412671,
+        "term_gate_fwhm": 2.7900825876495994e-12,
+        "term_lambda": 3.1782525174495556e-11,
+        "term_intensity": 0.0007296328794558976,
+        "term_fwhm": 0.00046447787308287973
+      },
+      "features": {
+        "y": 0.0004410202879458658,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 424.906,
+          "intensity_max": 0.7298828124999981,
+          "fwhm": 109.1780464975846,
+          "match_score": 0.0004410202879458658,
+          "intensity_at_lambda": 0.6852663352272734,
+          "term_gate_Imin": 0.0007882905459412671,
+          "term_gate_fwhm": 2.7900825876495994e-12,
+          "term_lambda": 3.1782525174495556e-11,
+          "term_intensity": 0.0007296328794558976,
+          "term_fwhm": 0.00046447787308287973
+        }
+      }
+    },
+    {
+      "n": 38,
+      "x": {
+        "Ag": 16.054137114107398,
+        "ASC": 16.054137114107398,
+        "KOH": 0.0,
+        "CTAB": 7.8917257717852
+      },
+      "sample_path": "scans\\campaign\\exp_038.txt",
+      "background_path": "scans\\campaign\\exp_038_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_038.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 3.015260483426946e-05,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 419.504,
+        "intensity_max": 0.10062500000000033,
+        "fwhm": 299.65925922920894,
+        "match_score": 3.015260483426946e-05,
+        "intensity_at_lambda": 0.09581321022727286,
+        "term_gate_Imin": 3.0056600311975707e-69,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 0.00011860024566836657,
+        "term_intensity": 1.3093305220278989e-14,
+        "term_fwhm": 2.945884011575358e-115
+      },
+      "features": {
+        "y": 3.015260483426946e-05,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 419.504,
+          "intensity_max": 0.10062500000000033,
+          "fwhm": 299.65925922920894,
+          "match_score": 3.015260483426946e-05,
+          "intensity_at_lambda": 0.09581321022727286,
+          "term_gate_Imin": 3.0056600311975707e-69,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 0.00011860024566836657,
+          "term_intensity": 1.3093305220278989e-14,
+          "term_fwhm": 2.945884011575358e-115
+        }
+      }
+    },
+    {
+      "n": 39,
+      "x": {
+        "Ag": 12.218021386006985,
+        "ASC": 12.218021386006985,
+        "KOH": 10.822309849639039,
+        "CTAB": 4.741647378346992
+      },
+      "sample_path": "scans\\campaign\\exp_039.txt",
+      "background_path": "scans\\campaign\\exp_039_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_039.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.25811372359451584,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 397.433,
+        "intensity_max": 1.9790234375000009,
+        "fwhm": 96.19923734032471,
+        "match_score": 0.25811372359451584,
+        "intensity_at_lambda": 1.908799715909091,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.0002745223649089863,
+        "term_lambda": 1.0180762376292791e-10,
+        "term_intensity": 3.549698270113757e-05,
+        "term_fwhm": 0.032322225607777255
+      },
+      "features": {
+        "y": 0.25811372359451584,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 397.433,
+          "intensity_max": 1.9790234375000009,
+          "fwhm": 96.19923734032471,
+          "match_score": 0.25811372359451584,
+          "intensity_at_lambda": 1.908799715909091,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.0002745223649089863,
+          "term_lambda": 1.0180762376292791e-10,
+          "term_intensity": 3.549698270113757e-05,
+          "term_fwhm": 0.032322225607777255
+        }
+      }
+    },
+    {
+      "n": 40,
+      "x": {
+        "Ag": 7.800253390762038,
+        "ASC": 7.800253390762038,
+        "KOH": 10.468974534350608,
+        "CTAB": 13.930518684125316
+      },
+      "sample_path": "scans\\campaign\\exp_040.txt",
+      "background_path": "scans\\campaign\\exp_040_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_040.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.5828101615833403,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 1.613242187500002,
+        "fwhm": 75.51461360366841,
+        "match_score": 0.5828101615833403,
+        "intensity_at_lambda": 1.5890944602272723,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.1129896237676738,
+        "term_fwhm": 0.8589411957396442
+      },
+      "features": {
+        "y": 0.5828101615833403,
+        "valid": true,
+        "gates_ok": true,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 1.613242187500002,
+          "fwhm": 75.51461360366841,
+          "match_score": 0.5828101615833403,
+          "intensity_at_lambda": 1.5890944602272723,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.1129896237676738,
+          "term_fwhm": 0.8589411957396442
+        }
+      }
+    },
+    {
+      "n": 41,
+      "x": {
+        "Ag": 14.792008599858326,
+        "ASC": 14.792008599858326,
+        "KOH": 5.375595891930229,
+        "CTAB": 5.040386908353117
+      },
+      "sample_path": "scans\\campaign\\exp_041.txt",
+      "background_path": "scans\\campaign\\exp_041_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_041.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.4047659693976938,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 416.98,
+        "intensity_max": 1.4566015624999986,
+        "fwhm": 105.76518052009214,
+        "match_score": 0.4047659693976938,
+        "intensity_at_lambda": 1.4258167613636379,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 9.783618974689234e-10,
+        "term_lambda": 0.011446743499021778,
+        "term_intensity": 0.5798540325954487,
+        "term_fwhm": 0.0016686494569062992
+      },
+      "features": {
+        "y": 0.4047659693976938,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 416.98,
+          "intensity_max": 1.4566015624999986,
+          "fwhm": 105.76518052009214,
+          "match_score": 0.4047659693976938,
+          "intensity_at_lambda": 1.4258167613636379,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 9.783618974689234e-10,
+          "term_lambda": 0.011446743499021778,
+          "term_intensity": 0.5798540325954487,
+          "term_fwhm": 0.0016686494569062992
+        }
+      }
+    },
+    {
+      "n": 42,
+      "x": {
+        "Ag": 11.542919104473283,
+        "ASC": 11.542919104473283,
+        "KOH": 6.9844749250196765,
+        "CTAB": 9.929686866033755
+      },
+      "sample_path": "scans\\campaign\\exp_042.txt",
+      "background_path": "scans\\campaign\\exp_042_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_042.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.30990653563038517,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 421.306,
+        "intensity_max": 1.038203125,
+        "fwhm": 105.29627099721569,
+        "match_score": 0.30990653563038517,
+        "intensity_at_lambda": 1.0026136363636362,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 2.0675191040729977e-09,
+        "term_lambda": 1.7139592720537772e-06,
+        "term_intensity": 0.21804411782413044,
+        "term_fwhm": 0.001971158709864986
+      },
+      "features": {
+        "y": 0.30990653563038517,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 421.306,
+          "intensity_max": 1.038203125,
+          "fwhm": 105.29627099721569,
+          "match_score": 0.30990653563038517,
+          "intensity_at_lambda": 1.0026136363636362,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 2.0675191040729977e-09,
+          "term_lambda": 1.7139592720537772e-06,
+          "term_intensity": 0.21804411782413044,
+          "term_fwhm": 0.001971158709864986
+        }
+      }
+    },
+    {
+      "n": 43,
+      "x": {
+        "Ag": 9.72092413573785,
+        "ASC": 9.72092413573785,
+        "KOH": 13.968075845832972,
+        "CTAB": 6.590075882691331
+      },
+      "sample_path": "scans\\campaign\\exp_043.txt",
+      "background_path": "scans\\campaign\\exp_043_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_043.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.2784459042849373,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 402.876,
+        "intensity_max": 1.8109374999999996,
+        "fwhm": 89.69145575477154,
+        "match_score": 0.2784459042849373,
+        "intensity_at_lambda": 1.7577308238636358,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.05312355603050578,
+        "term_lambda": 0.00026127893626389377,
+        "term_intensity": 0.00302371360875289,
+        "term_fwhm": 0.1438812246317871
+      },
+      "features": {
+        "y": 0.2784459042849373,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 402.876,
+          "intensity_max": 1.8109374999999996,
+          "fwhm": 89.69145575477154,
+          "match_score": 0.2784459042849373,
+          "intensity_at_lambda": 1.7577308238636358,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.05312355603050578,
+          "term_lambda": 0.00026127893626389377,
+          "term_intensity": 0.00302371360875289,
+          "term_fwhm": 0.1438812246317871
+        }
+      }
+    },
+    {
+      "n": 44,
+      "x": {
+        "Ag": 11.975762863638378,
+        "ASC": 11.975762863638378,
+        "KOH": 6.993072935632106,
+        "CTAB": 9.05540133709114
+      },
+      "sample_path": "scans\\campaign\\exp_044.txt",
+      "background_path": "scans\\campaign\\exp_044_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_044.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.24581735816129519,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 421.306,
+        "intensity_max": 0.8848046874999967,
+        "fwhm": 106.46313103607793,
+        "match_score": 0.24581735816129519,
+        "intensity_at_lambda": 0.8523721590909097,
+        "term_gate_Imin": 0.9445829857343576,
+        "term_gate_fwhm": 3.1316504712111626e-10,
+        "term_lambda": 1.7139592720537772e-06,
+        "term_intensity": 0.021691701726529646,
+        "term_fwhm": 0.0012968725745532666
+      },
+      "features": {
+        "y": 0.24581735816129519,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 421.306,
+          "intensity_max": 0.8848046874999967,
+          "fwhm": 106.46313103607793,
+          "match_score": 0.24581735816129519,
+          "intensity_at_lambda": 0.8523721590909097,
+          "term_gate_Imin": 0.9445829857343576,
+          "term_gate_fwhm": 3.1316504712111626e-10,
+          "term_lambda": 1.7139592720537772e-06,
+          "term_intensity": 0.021691701726529646,
+          "term_fwhm": 0.0012968725745532666
+        }
+      }
+    },
+    {
+      "n": 45,
+      "x": {
+        "Ag": 8.472284455985573,
+        "ASC": 8.472284455985573,
+        "KOH": 23.055431088028854,
+        "CTAB": 0.0
+      },
+      "sample_path": "scans\\campaign\\exp_045.txt",
+      "background_path": "scans\\campaign\\exp_045_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_045.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 2.7410114791669826e-09,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 398.885,
+        "intensity_max": 0.23785156250000022,
+        "fwhm": 681.7714761853592,
+        "match_score": 2.7410114791669826e-09,
+        "intensity_at_lambda": 0.22976917613636258,
+        "term_gate_Imin": 9.651928375067065e-48,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 1.076836546182759e-08,
+        "term_intensity": 1.29463562292074e-11,
+        "term_fwhm": 0.0
+      },
+      "features": {
+        "y": 2.7410114791669826e-09,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 398.885,
+          "intensity_max": 0.23785156250000022,
+          "fwhm": 681.7714761853592,
+          "match_score": 2.7410114791669826e-09,
+          "intensity_at_lambda": 0.22976917613636258,
+          "term_gate_Imin": 9.651928375067065e-48,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 1.076836546182759e-08,
+          "term_intensity": 1.29463562292074e-11,
+          "term_fwhm": 0.0
+        }
+      }
+    },
+    {
+      "n": 46,
+      "x": {
+        "Ag": 7.9198512943233315,
+        "ASC": 7.9198512943233315,
+        "KOH": 18.8344500856655,
+        "CTAB": 5.325847325687834
+      },
+      "sample_path": "scans\\campaign\\exp_046.txt",
+      "background_path": "scans\\campaign\\exp_046_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_046.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.4992872891680222,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 400.7,
+        "intensity_max": 1.5300781249999988,
+        "fwhm": 81.78516945034931,
+        "match_score": 0.4992872891680222,
+        "intensity_at_lambda": 1.4455894886363638,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.9052098927774448,
+        "term_lambda": 1.7406533964932477e-06,
+        "term_intensity": 0.30840102851344137,
+        "term_fwhm": 0.499348467709804
+      },
+      "features": {
+        "y": 0.4992872891680222,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 400.7,
+          "intensity_max": 1.5300781249999988,
+          "fwhm": 81.78516945034931,
+          "match_score": 0.4992872891680222,
+          "intensity_at_lambda": 1.4455894886363638,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.9052098927774448,
+          "term_lambda": 1.7406533964932477e-06,
+          "term_intensity": 0.30840102851344137,
+          "term_fwhm": 0.499348467709804
+        }
+      }
+    },
+    {
+      "n": 47,
+      "x": {
+        "Ag": 9.718843549837926,
+        "ASC": 9.718843549837926,
+        "KOH": 8.675253267912252,
+        "CTAB": 11.887059632411894
+      },
+      "sample_path": "scans\\campaign\\exp_047.txt",
+      "background_path": "scans\\campaign\\exp_047_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_047.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.32857210810398874,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 416.619,
+        "intensity_max": 1.5610937499999997,
+        "fwhm": 91.53392101033307,
+        "match_score": 0.32857210810398874,
+        "intensity_at_lambda": 1.5458380681818198,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.015650863566992176,
+        "term_lambda": 0.019319407371909483,
+        "term_intensity": 0.21983287172347177,
+        "term_fwhm": 0.09841630667652443
+      },
+      "features": {
+        "y": 0.32857210810398874,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 416.619,
+          "intensity_max": 1.5610937499999997,
+          "fwhm": 91.53392101033307,
+          "match_score": 0.32857210810398874,
+          "intensity_at_lambda": 1.5458380681818198,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.015650863566992176,
+          "term_lambda": 0.019319407371909483,
+          "term_intensity": 0.21983287172347177,
+          "term_fwhm": 0.09841630667652443
+        }
+      }
+    },
+    {
+      "n": 48,
+      "x": {
+        "Ag": 10.355288921894305,
+        "ASC": 10.355288921894305,
+        "KOH": 6.663920730992876,
+        "CTAB": 12.625501425218513
+      },
+      "sample_path": "scans\\campaign\\exp_048.txt",
+      "background_path": "scans\\campaign\\exp_048_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_048.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 6.255737949956782e-05,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 424.546,
+        "intensity_max": 0.6057812499999997,
+        "fwhm": 109.0971064290473,
+        "match_score": 6.255737949956782e-05,
+        "intensity_at_lambda": 0.5809659090909092,
+        "term_gate_Imin": 5.216661475774291e-10,
+        "term_gate_fwhm": 3.233195724330848e-12,
+        "term_lambda": 1.0931751353052469e-10,
+        "term_intensity": 2.232573502676362e-05,
+        "term_fwhm": 0.00047942712538368004
+      },
+      "features": {
+        "y": 6.255737949956782e-05,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 424.546,
+          "intensity_max": 0.6057812499999997,
+          "fwhm": 109.0971064290473,
+          "match_score": 6.255737949956782e-05,
+          "intensity_at_lambda": 0.5809659090909092,
+          "term_gate_Imin": 5.216661475774291e-10,
+          "term_gate_fwhm": 3.233195724330848e-12,
+          "term_lambda": 1.0931751353052469e-10,
+          "term_intensity": 2.232573502676362e-05,
+          "term_fwhm": 0.00047942712538368004
+        }
+      }
+    },
+    {
+      "n": 49,
+      "x": {
+        "Ag": 17.560007126628463,
+        "ASC": 17.560007126628463,
+        "KOH": 4.8799857467430705,
+        "CTAB": 0.0
+      },
+      "sample_path": "scans\\campaign\\exp_049.txt",
+      "background_path": "scans\\campaign\\exp_049_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_049.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 2.0665669084283286e-12,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 396.706,
+        "intensity_max": 0.11851562500000018,
+        "fwhm": 486.39334422657953,
+        "match_score": 2.0665669084283286e-12,
+        "intensity_at_lambda": 0.11216264204545431,
+        "term_gate_Imin": 3.241676435528489e-66,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 8.094757386763719e-12,
+        "term_intensity": 3.373911972104136e-14,
+        "term_fwhm": 0.0
+      },
+      "features": {
+        "y": 2.0665669084283286e-12,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 396.706,
+          "intensity_max": 0.11851562500000018,
+          "fwhm": 486.39334422657953,
+          "match_score": 2.0665669084283286e-12,
+          "intensity_at_lambda": 0.11216264204545431,
+          "term_gate_Imin": 3.241676435528489e-66,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 8.094757386763719e-12,
+          "term_intensity": 3.373911972104136e-14,
+          "term_fwhm": 0.0
+        }
+      }
+    },
+    {
+      "n": 50,
+      "x": {
+        "Ag": 4.406236753594736,
+        "ASC": 4.406236753594736,
+        "KOH": 8.141545007294614,
+        "CTAB": 23.045981485515917
+      },
+      "sample_path": "scans\\campaign\\exp_050.txt",
+      "background_path": "scans\\campaign\\exp_050_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_050.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.6922841332947709,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 411.925,
+        "intensity_max": 0.8768359375,
+        "fwhm": 71.23229748127977,
+        "match_score": 0.6922841332947709,
+        "intensity_at_lambda": 0.8709161931818206,
+        "term_gate_Imin": 0.8759140091569554,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.8985677923683898,
+        "term_intensity": 0.018699004849451282,
+        "term_fwhm": 0.9924359669670777
+      },
+      "features": {
+        "y": 0.6922841332947709,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 411.925,
+          "intensity_max": 0.8768359375,
+          "fwhm": 71.23229748127977,
+          "match_score": 0.6922841332947709,
+          "intensity_at_lambda": 0.8709161931818206,
+          "term_gate_Imin": 0.8759140091569554,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.8985677923683898,
+          "term_intensity": 0.018699004849451282,
+          "term_fwhm": 0.9924359669670777
+        }
+      }
+    },
+    {
+      "n": 51,
+      "x": {
+        "Ag": 5.120275525944262,
+        "ASC": 5.120275525944262,
+        "KOH": 3.9998893616442848,
+        "CTAB": 25.759559586467194
+      },
+      "sample_path": "scans\\campaign\\exp_051.txt",
+      "background_path": "scans\\campaign\\exp_051_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_051.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.006709809108341565,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 422.746,
+        "intensity_max": 0.7739843750000018,
+        "fwhm": 100.51736853317095,
+        "match_score": 0.006709809108341565,
+        "intensity_at_lambda": 0.7427947443181822,
+        "term_gate_Imin": 0.019821812970279983,
+        "term_gate_fwhm": 1.9356345349759084e-06,
+        "term_lambda": 3.2369005253084036e-08,
+        "term_intensity": 0.0021362125834300584,
+        "term_fwhm": 0.009499188444239732
+      },
+      "features": {
+        "y": 0.006709809108341565,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 422.746,
+          "intensity_max": 0.7739843750000018,
+          "fwhm": 100.51736853317095,
+          "match_score": 0.006709809108341565,
+          "intensity_at_lambda": 0.7427947443181822,
+          "term_gate_Imin": 0.019821812970279983,
+          "term_gate_fwhm": 1.9356345349759084e-06,
+          "term_lambda": 3.2369005253084036e-08,
+          "term_intensity": 0.0021362125834300584,
+          "term_fwhm": 0.009499188444239732
+        }
+      }
+    },
+    {
+      "n": 52,
+      "x": {
+        "Ag": 4.03066194046981,
+        "ASC": 4.03066194046981,
+        "KOH": 10.480099925049696,
+        "CTAB": 21.458576194010686
+      },
+      "sample_path": "scans\\campaign\\exp_052.txt",
+      "background_path": "scans\\campaign\\exp_052_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_052.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 0.5763849271596493,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 408.308,
+        "intensity_max": 0.8804296874999976,
+        "fwhm": 70.27902097457638,
+        "match_score": 0.5763849271596493,
+        "intensity_at_lambda": 0.8716903409090921,
+        "term_gate_Imin": 0.909766602692797,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.404194937027607,
+        "term_intensity": 0.020000794732641526,
+        "term_fwhm": 0.999610812231947
+      },
+      "features": {
+        "y": 0.5763849271596493,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 408.308,
+          "intensity_max": 0.8804296874999976,
+          "fwhm": 70.27902097457638,
+          "match_score": 0.5763849271596493,
+          "intensity_at_lambda": 0.8716903409090921,
+          "term_gate_Imin": 0.909766602692797,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.404194937027607,
+          "term_intensity": 0.020000794732641526,
+          "term_fwhm": 0.999610812231947
+        }
+      }
+    },
+    {
+      "n": 53,
+      "x": {
+        "Ag": 6.095109731521896,
+        "ASC": 6.095109731521896,
+        "KOH": 27.809780536956204,
+        "CTAB": 0.0
+      },
+      "sample_path": "scans\\campaign\\exp_053.txt",
+      "background_path": "scans\\campaign\\exp_053_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_053.csv",
+      "tube_index": null,
+      "phase": "bo",
+      "y": 7.541953931561609e-13,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 395.98,
+        "intensity_max": 0.20273437500000083,
+        "fwhm": 667.456979151108,
+        "match_score": 7.541953931561609e-13,
+        "intensity_at_lambda": 0.19447798295454544,
+        "term_gate_Imin": 7.335499680067735e-53,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 5.660748962113848e-13,
+        "term_intensity": 2.4004269835361816e-12,
+        "term_fwhm": 0.0
+      },
+      "features": {
+        "y": 7.541953931561609e-13,
+        "valid": true,
+        "gates_ok": false,
+        "reason": "",
+        "metrics": {
+          "lambda_max": 395.98,
+          "intensity_max": 0.20273437500000083,
+          "fwhm": 667.456979151108,
+          "match_score": 7.541953931561609e-13,
+          "intensity_at_lambda": 0.19447798295454544,
+          "term_gate_Imin": 7.335499680067735e-53,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 5.660748962113848e-13,
+          "term_intensity": 2.4004269835361816e-12,
+          "term_fwhm": 0.0
+        }
+      }
+    },
+    {
+      "n": 54,
+      "x": {
+        "Ag": 4.491734541346479,
+        "ASC": 4.491734541346479,
+        "KOH": 10.18636052576608,
+        "CTAB": 20.830170391540964
+      },
+      "sample_path": "scans\\campaign\\exp_054.txt",
+      "background_path": "scans\\campaign\\exp_054_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_054.csv",
+      "tube_index": 114,
+      "phase": "bo",
+      "y": 0.5693836658351217,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.585,
+        "intensity_max": 0.9695703124999987,
+        "fwhm": 67.45481777680402,
+        "match_score": 0.5693836658351217,
+        "intensity_at_lambda": 0.956828835227272,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.2327528483711844,
+        "term_intensity": 0.0883626255837791,
+        "term_fwhm": 0.9681291678496758
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_054.txt",
+        "metrics": {
+          "lambda_max": 407.585,
+          "intensity_max": 0.9695703124999987,
+          "fwhm": 67.45481777680402,
+          "match_score": 0.5693836658351217,
+          "intensity_at_lambda": 0.956828835227272,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.2327528483711844,
+          "term_intensity": 0.0883626255837791,
+          "term_fwhm": 0.9681291678496758
+        },
+        "y": 0.5693836658351217,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 55,
+      "x": {
+        "Ag": 12.045066700696736,
+        "ASC": 12.045066700696736,
+        "KOH": 15.909866598606524,
+        "CTAB": 0.0
+      },
+      "sample_path": "scans\\campaign\\exp_055.txt",
+      "background_path": "scans\\campaign\\exp_055_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_055.csv",
+      "tube_index": 115,
+      "phase": "bo",
+      "y": 6.775411680485473e-08,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 446.053,
+        "intensity_max": 0.4746484374999999,
+        "fwhm": 533.2184746608814,
+        "match_score": 6.775411680485473e-08,
+        "intensity_at_lambda": 0.45552201704545436,
+        "term_gate_Imin": 3.971409970652982e-20,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 1.9819874533717925e-67,
+        "term_intensity": 2.6649952609905557e-07,
+        "term_fwhm": 0.0
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_055.txt",
+        "metrics": {
+          "lambda_max": 446.053,
+          "intensity_max": 0.4746484374999999,
+          "fwhm": 533.2184746608814,
+          "match_score": 6.775411680485473e-08,
+          "intensity_at_lambda": 0.45552201704545436,
+          "term_gate_Imin": 3.971409970652982e-20,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 1.9819874533717925e-67,
+          "term_intensity": 2.6649952609905557e-07,
+          "term_fwhm": 0.0
+        },
+        "y": 6.775411680485473e-08,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 56,
+      "x": {
+        "Ag": 4.0251069251217775,
+        "ASC": 4.0251069251217775,
+        "KOH": 14.959732223614198,
+        "CTAB": 16.99005392614225
+      },
+      "sample_path": "scans\\campaign\\exp_056.txt",
+      "background_path": "scans\\campaign\\exp_056_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_056.csv",
+      "tube_index": 118,
+      "phase": "bo",
+      "y": 0.7222963468611767,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 410.479,
+        "intensity_max": 0.8822656249999974,
+        "fwhm": 71.45568957605474,
+        "match_score": 0.7222963468611767,
+        "intensity_at_lambda": 0.8769353693181811,
+        "term_gate_Imin": 0.9252823819426446,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.9666390461810965,
+        "term_intensity": 0.020695843390642527,
+        "term_fwhm": 0.9894607702990965
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_056.txt",
+        "metrics": {
+          "lambda_max": 410.479,
+          "intensity_max": 0.8822656249999974,
+          "fwhm": 71.45568957605474,
+          "match_score": 0.7222963468611767,
+          "intensity_at_lambda": 0.8769353693181811,
+          "term_gate_Imin": 0.9252823819426446,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.9666390461810965,
+          "term_intensity": 0.020695843390642527,
+          "term_fwhm": 0.9894607702990965
+        },
+        "y": 0.7222963468611767,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 57,
+      "x": {
+        "Ag": 4.055759501410331,
+        "ASC": 4.055759501410331,
+        "KOH": 18.808203144023068,
+        "CTAB": 13.08027785315627
+      },
+      "sample_path": "scans\\campaign\\exp_057.txt",
+      "background_path": "scans\\campaign\\exp_057_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_057.csv",
+      "tube_index": 121,
+      "phase": "bo",
+      "y": 0.6622585123011404,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 409.032,
+        "intensity_max": 0.9391796874999996,
+        "fwhm": 69.8078415760869,
+        "match_score": 0.6622585123011404,
+        "intensity_at_lambda": 0.9342187500000005,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.6162343188710618,
+        "term_intensity": 0.05540197956687112,
+        "term_fwhm": 0.9998153927426133
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_057.txt",
+        "metrics": {
+          "lambda_max": 409.032,
+          "intensity_max": 0.9391796874999996,
+          "fwhm": 69.8078415760869,
+          "match_score": 0.6622585123011404,
+          "intensity_at_lambda": 0.9342187500000005,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.6162343188710618,
+          "term_intensity": 0.05540197956687112,
+          "term_fwhm": 0.9998153927426133
+        },
+        "y": 0.6622585123011404,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 58,
+      "x": {
+        "Ag": 4.192548594052784,
+        "ASC": 4.192548594052784,
+        "KOH": 15.619134501821003,
+        "CTAB": 15.99576831007343
+      },
+      "sample_path": "scans\\campaign\\exp_058.txt",
+      "background_path": "scans\\campaign\\exp_058_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_058.csv",
+      "tube_index": 122,
+      "phase": "bo",
+      "y": 0.5162533656320415,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 406.499,
+        "intensity_max": 0.9241796874999989,
+        "fwhm": 66.64447156717705,
+        "match_score": 0.5162533656320415,
+        "intensity_at_lambda": 0.9145383522727247,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.07947004466454265,
+        "term_intensity": 0.043339672968889256,
+        "term_fwhm": 0.9452575439698534
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_058.txt",
+        "metrics": {
+          "lambda_max": 406.499,
+          "intensity_max": 0.9241796874999989,
+          "fwhm": 66.64447156717705,
+          "match_score": 0.5162533656320415,
+          "intensity_at_lambda": 0.9145383522727247,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.07947004466454265,
+          "term_intensity": 0.043339672968889256,
+          "term_fwhm": 0.9452575439698534
+        },
+        "y": 0.5162533656320415,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 59,
+      "x": {
+        "Ag": 4.322288387165407,
+        "ASC": 4.322288387165407,
+        "KOH": 21.720303150061714,
+        "CTAB": 9.635120075607471
+      },
+      "sample_path": "scans\\campaign\\exp_059.txt",
+      "background_path": "scans\\campaign\\exp_059_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_059.csv",
+      "tube_index": 123,
+      "phase": "bo",
+      "y": 0.683847353756476,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 409.032,
+        "intensity_max": 1.0027343749999997,
+        "fwhm": 69.78768296892986,
+        "match_score": 0.683847353756476,
+        "intensity_at_lambda": 0.9968394886363641,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.6162343188710618,
+        "term_intensity": 0.14033711060213377,
+        "term_fwhm": 0.9997746327905935
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_059.txt",
+        "metrics": {
+          "lambda_max": 409.032,
+          "intensity_max": 1.0027343749999997,
+          "fwhm": 69.78768296892986,
+          "match_score": 0.683847353756476,
+          "intensity_at_lambda": 0.9968394886363641,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.6162343188710618,
+          "term_intensity": 0.14033711060213377,
+          "term_fwhm": 0.9997746327905935
+        },
+        "y": 0.683847353756476,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 60,
+      "x": {
+        "Ag": 4.531851977138348,
+        "ASC": 4.531851977138348,
+        "KOH": 18.892227606801285,
+        "CTAB": 12.04406843892202
+      },
+      "sample_path": "scans\\campaign\\exp_060.txt",
+      "background_path": "scans\\campaign\\exp_060_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_060.csv",
+      "tube_index": 124,
+      "phase": "bo",
+      "y": 0.5898656655013957,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.223,
+        "intensity_max": 1.0460937500000018,
+        "fwhm": 67.04230833523621,
+        "match_score": 0.5898656655013957,
+        "intensity_at_lambda": 1.0338636363636367,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.16809665712394917,
+        "term_intensity": 0.23868018747371902,
+        "term_fwhm": 0.9572030850881896
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_060.txt",
+        "metrics": {
+          "lambda_max": 407.223,
+          "intensity_max": 1.0460937500000018,
+          "fwhm": 67.04230833523621,
+          "match_score": 0.5898656655013957,
+          "intensity_at_lambda": 1.0338636363636367,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.16809665712394917,
+          "term_intensity": 0.23868018747371902,
+          "term_fwhm": 0.9572030850881896
+        },
+        "y": 0.5898656655013957,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 61,
+      "x": {
+        "Ag": 4.190031068996212,
+        "ASC": 4.190031068996212,
+        "KOH": 17.840138909115538,
+        "CTAB": 13.779798952892037
+      },
+      "sample_path": "scans\\campaign\\exp_061.txt",
+      "background_path": "scans\\campaign\\exp_061_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_061.csv",
+      "tube_index": 125,
+      "phase": "bo",
+      "y": 0.6619760349974686,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 409.032,
+        "intensity_max": 0.9381249999999997,
+        "fwhm": 70.33814509853136,
+        "match_score": 0.6619760349974686,
+        "intensity_at_lambda": 0.9336896306818189,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.6162343188710618,
+        "term_intensity": 0.05447147411903588,
+        "term_fwhm": 0.9994284528570262
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_061.txt",
+        "metrics": {
+          "lambda_max": 409.032,
+          "intensity_max": 0.9381249999999997,
+          "fwhm": 70.33814509853136,
+          "match_score": 0.6619760349974686,
+          "intensity_at_lambda": 0.9336896306818189,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.6162343188710618,
+          "term_intensity": 0.05447147411903588,
+          "term_fwhm": 0.9994284528570262
+        },
+        "y": 0.6619760349974686,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 62,
+      "x": {
+        "Ag": 4.912947910801036,
+        "ASC": 4.912947910801036,
+        "KOH": 20.448257589703026,
+        "CTAB": 9.725846588694898
+      },
+      "sample_path": "scans\\campaign\\exp_062.txt",
+      "background_path": "scans\\campaign\\exp_062_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_062.csv",
+      "tube_index": 126,
+      "phase": "bo",
+      "y": 0.7714298697892449,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 412.647,
+        "intensity_max": 1.0966796875000002,
+        "fwhm": 72.13638062827232,
+        "match_score": 0.7714298697892449,
+        "intensity_at_lambda": 1.0940660511363642,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.7124282134271285,
+        "term_intensity": 0.3990582965539609,
+        "term_fwhm": 0.9774378096927311
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_062.txt",
+        "metrics": {
+          "lambda_max": 412.647,
+          "intensity_max": 1.0966796875000002,
+          "fwhm": 72.13638062827232,
+          "match_score": 0.7714298697892449,
+          "intensity_at_lambda": 1.0940660511363642,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.7124282134271285,
+          "term_intensity": 0.3990582965539609,
+          "term_fwhm": 0.9774378096927311
+        },
+        "y": 0.7714298697892449,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 63,
+      "x": {
+        "Ag": 5.202956617030363,
+        "ASC": 5.202956617030363,
+        "KOH": 20.759904947082664,
+        "CTAB": 8.83418181885661
+      },
+      "sample_path": "scans\\campaign\\exp_063.txt",
+      "background_path": "scans\\campaign\\exp_063_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_063.csv",
+      "tube_index": 127,
+      "phase": "bo",
+      "y": 0.0005426162164659675,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 655.051,
+        "intensity_max": 0.7358203124999999,
+        "fwhm": 695.6346021502243,
+        "match_score": 0.0005426162164659675,
+        "intensity_at_lambda": 0.7046413352272729,
+        "term_gate_Imin": 0.0012868626260860163,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 0.0,
+        "term_intensity": 0.0008474278253467893,
+        "term_fwhm": 0.0
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_063.txt",
+        "metrics": {
+          "lambda_max": 655.051,
+          "intensity_max": 0.7358203124999999,
+          "fwhm": 695.6346021502243,
+          "match_score": 0.0005426162164659675,
+          "intensity_at_lambda": 0.7046413352272729,
+          "term_gate_Imin": 0.0012868626260860163,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 0.0,
+          "term_intensity": 0.0008474278253467893,
+          "term_fwhm": 0.0
+        },
+        "y": 0.0005426162164659675,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 64,
+      "x": {
+        "Ag": 20.0,
+        "ASC": 20.0,
+        "KOH": 0.0,
+        "CTAB": 0.0
+      },
+      "sample_path": "scans\\campaign\\exp_064.txt",
+      "background_path": "scans\\campaign\\exp_064_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_064.csv",
+      "tube_index": 128,
+      "phase": "bo",
+      "y": 5.335598524049473e-16,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 727.795,
+        "intensity_max": 0.06675781250000017,
+        "fwhm": 478.2192353246228,
+        "match_score": 5.335598524049473e-16,
+        "intensity_at_lambda": 0.04758522727272732,
+        "term_gate_Imin": 3.5382223370193423e-75,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 0.0,
+        "term_intensity": 2.098668752792793e-15,
+        "term_fwhm": 0.0
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_064.txt",
+        "metrics": {
+          "lambda_max": 727.795,
+          "intensity_max": 0.06675781250000017,
+          "fwhm": 478.2192353246228,
+          "match_score": 5.335598524049473e-16,
+          "intensity_at_lambda": 0.04758522727272732,
+          "term_gate_Imin": 3.5382223370193423e-75,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 0.0,
+          "term_intensity": 2.098668752792793e-15,
+          "term_fwhm": 0.0
+        },
+        "y": 5.335598524049473e-16,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 65,
+      "x": {
+        "Ag": 9.62830235131238,
+        "ASC": 9.62830235131238,
+        "KOH": 0.0,
+        "CTAB": 20.74339529737524
+      },
+      "sample_path": "scans\\campaign\\exp_065.txt",
+      "background_path": "scans\\campaign\\exp_065_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_065.csv",
+      "tube_index": 129,
+      "phase": "bo",
+      "y": 3.8092079912916736e-16,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 340.235,
+        "intensity_max": 0.060625000000000165,
+        "fwhm": 168.9476372099122,
+        "match_score": 3.8092079912916736e-16,
+        "intensity_at_lambda": 0.016914062499999934,
+        "term_gate_Imin": 2.8106271794283215e-76,
+        "term_gate_fwhm": 4.216993275050727e-108,
+        "term_lambda": 1.408453324557164e-272,
+        "term_intensity": 1.4982882201775691e-15,
+        "term_fwhm": 5.494224770037952e-22
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_065.txt",
+        "metrics": {
+          "lambda_max": 340.235,
+          "intensity_max": 0.060625000000000165,
+          "fwhm": 168.9476372099122,
+          "match_score": 3.8092079912916736e-16,
+          "intensity_at_lambda": 0.016914062499999934,
+          "term_gate_Imin": 2.8106271794283215e-76,
+          "term_gate_fwhm": 4.216993275050727e-108,
+          "term_lambda": 1.408453324557164e-272,
+          "term_intensity": 1.4982882201775691e-15,
+          "term_fwhm": 5.494224770037952e-22
+        },
+        "y": 3.8092079912916736e-16,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 66,
+      "x": {
+        "Ag": 4.556926270100023,
+        "ASC": 4.556926270100023,
+        "KOH": 11.743934319940633,
+        "CTAB": 19.142213139859322
+      },
+      "sample_path": "scans\\campaign\\exp_066.txt",
+      "background_path": "scans\\campaign\\exp_066_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_066.csv",
+      "tube_index": 130,
+      "phase": "bo",
+      "y": 0.741543265002191,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 411.563,
+        "intensity_max": 0.9111328124999983,
+        "fwhm": 72.3275959626788,
+        "match_score": 0.741543265002191,
+        "intensity_at_lambda": 0.9072407670454538,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.9611535272186614,
+        "term_intensity": 0.03472160718694714,
+        "term_fwhm": 0.9732750884350212
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_066.txt",
+        "metrics": {
+          "lambda_max": 411.563,
+          "intensity_max": 0.9111328124999983,
+          "fwhm": 72.3275959626788,
+          "match_score": 0.741543265002191,
+          "intensity_at_lambda": 0.9072407670454538,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.9611535272186614,
+          "term_intensity": 0.03472160718694714,
+          "term_fwhm": 0.9732750884350212
+        },
+        "y": 0.741543265002191,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 67,
+      "x": {
+        "Ag": 4.41607910756092,
+        "ASC": 4.41607910756092,
+        "KOH": 14.475881031713708,
+        "CTAB": 16.691960753164455
+      },
+      "sample_path": "scans\\campaign\\exp_067.txt",
+      "background_path": "scans\\campaign\\exp_067_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_067.csv",
+      "tube_index": 131,
+      "phase": "bo",
+      "y": 0.5969987457490532,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.947,
+        "intensity_max": 0.9807031249999985,
+        "fwhm": 69.41398371777444,
+        "match_score": 0.5969987457490532,
+        "intensity_at_lambda": 0.97110440340909,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.3118911204482976,
+        "term_intensity": 0.10377122713744465,
+        "term_fwhm": 0.9982843979154294
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_067.txt",
+        "metrics": {
+          "lambda_max": 407.947,
+          "intensity_max": 0.9807031249999985,
+          "fwhm": 69.41398371777444,
+          "match_score": 0.5969987457490532,
+          "intensity_at_lambda": 0.97110440340909,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.3118911204482976,
+          "term_intensity": 0.10377122713744465,
+          "term_fwhm": 0.9982843979154294
+        },
+        "y": 0.5969987457490532,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 68,
+      "x": {
+        "Ag": 5.842804835233494,
+        "ASC": 5.842804835233494,
+        "KOH": 7.832338574381888,
+        "CTAB": 20.482051755151122
+      },
+      "sample_path": "scans\\campaign\\exp_068.txt",
+      "background_path": "scans\\campaign\\exp_068_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_068.csv",
+      "tube_index": 132,
+      "phase": "bo",
+      "y": 0.9033562718922709,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 411.925,
+        "intensity_max": 1.1953906249999982,
+        "fwhm": 75.37780931117499,
+        "match_score": 0.9033562718922709,
+        "intensity_at_lambda": 1.1917151988636352,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.8985677923683898,
+        "term_intensity": 0.7841299857883105,
+        "term_fwhm": 0.865364767041926
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_068.txt",
+        "metrics": {
+          "lambda_max": 411.925,
+          "intensity_max": 1.1953906249999982,
+          "fwhm": 75.37780931117499,
+          "match_score": 0.9033562718922709,
+          "intensity_at_lambda": 1.1917151988636352,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.8985677923683898,
+          "term_intensity": 0.7841299857883105,
+          "term_fwhm": 0.865364767041926
+        },
+        "y": 0.9033562718922709,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 69,
+      "x": {
+        "Ag": 6.744448575842873,
+        "ASC": 6.744448575842873,
+        "KOH": 5.882606987456993,
+        "CTAB": 20.628495860857264
+      },
+      "sample_path": "scans\\campaign\\exp_069.txt",
+      "background_path": "scans\\campaign\\exp_069_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_069.csv",
+      "tube_index": 133,
+      "phase": "bo",
+      "y": 0.44033951716642356,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 416.258,
+        "intensity_max": 1.1646093750000002,
+        "fwhm": 93.05083203553704,
+        "match_score": 0.44033951716642356,
+        "intensity_at_lambda": 1.1484126420454517,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 0.004879894024622581,
+        "term_lambda": 0.03156139760256644,
+        "term_intensity": 0.665413158119492,
+        "term_fwhm": 0.07017913125939385
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_069.txt",
+        "metrics": {
+          "lambda_max": 416.258,
+          "intensity_max": 1.1646093750000002,
+          "fwhm": 93.05083203553704,
+          "match_score": 0.44033951716642356,
+          "intensity_at_lambda": 1.1484126420454517,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 0.004879894024622581,
+          "term_lambda": 0.03156139760256644,
+          "term_intensity": 0.665413158119492,
+          "term_fwhm": 0.07017913125939385
+        },
+        "y": 0.44033951716642356,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 70,
+      "x": {
+        "Ag": 18.000077055138014,
+        "ASC": 18.000077055138014,
+        "KOH": 0.0,
+        "CTAB": 3.999845889723971
+      },
+      "sample_path": "scans\\campaign\\exp_070.txt",
+      "background_path": "scans\\campaign\\exp_070_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_070.csv",
+      "tube_index": 134,
+      "phase": "bo",
+      "y": 5.953469003366093e-13,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 512.366,
+        "intensity_max": 0.20222656250000065,
+        "fwhm": 656.5522919861123,
+        "match_score": 5.953469003366093e-13,
+        "intensity_at_lambda": 0.1618927556818179,
+        "term_gate_Imin": 6.158341102012856e-53,
+        "term_gate_fwhm": 0.0,
+        "term_lambda": 0.0,
+        "term_intensity": 2.3416978079906632e-12,
+        "term_fwhm": 0.0
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_070.txt",
+        "metrics": {
+          "lambda_max": 512.366,
+          "intensity_max": 0.20222656250000065,
+          "fwhm": 656.5522919861123,
+          "match_score": 5.953469003366093e-13,
+          "intensity_at_lambda": 0.1618927556818179,
+          "term_gate_Imin": 6.158341102012856e-53,
+          "term_gate_fwhm": 0.0,
+          "term_lambda": 0.0,
+          "term_intensity": 2.3416978079906632e-12,
+          "term_fwhm": 0.0
+        },
+        "y": 5.953469003366093e-13,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 71,
+      "x": {
+        "Ag": 7.30306189502757,
+        "ASC": 7.30306189502757,
+        "KOH": 0.0,
+        "CTAB": 25.393876209944857
+      },
+      "sample_path": "scans\\campaign\\exp_071.txt",
+      "background_path": "scans\\campaign\\exp_071_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_071.csv",
+      "tube_index": 135,
+      "phase": "bo",
+      "y": 2.1439965558322006e-16,
+      "valid": true,
+      "gates_ok": false,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 340.235,
+        "intensity_max": 0.05023437500000019,
+        "fwhm": 174.33236481581605,
+        "match_score": 2.1439965558322006e-16,
+        "intensity_at_lambda": 0.013018465909090863,
+        "term_gate_Imin": 3.687473707246165e-78,
+        "term_gate_fwhm": 1.7018244564707002e-121,
+        "term_lambda": 1.408453324557164e-272,
+        "term_intensity": 8.433053108841921e-16,
+        "term_fwhm": 2.306728971942555e-24
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_071.txt",
+        "metrics": {
+          "lambda_max": 340.235,
+          "intensity_max": 0.05023437500000019,
+          "fwhm": 174.33236481581605,
+          "match_score": 2.1439965558322006e-16,
+          "intensity_at_lambda": 0.013018465909090863,
+          "term_gate_Imin": 3.687473707246165e-78,
+          "term_gate_fwhm": 1.7018244564707002e-121,
+          "term_lambda": 1.408453324557164e-272,
+          "term_intensity": 8.433053108841921e-16,
+          "term_fwhm": 2.306728971942555e-24
+        },
+        "y": 2.1439965558322006e-16,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": false,
+        "reason": ""
+      }
+    },
+    {
+      "n": 72,
+      "x": {
+        "Ag": 4.945083830886491,
+        "ASC": 4.945083830886491,
+        "KOH": 10.631710018772154,
+        "CTAB": 19.478122319454865
+      },
+      "sample_path": "scans\\campaign\\exp_072.txt",
+      "background_path": "scans\\campaign\\exp_072_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_072.csv",
+      "tube_index": 136,
+      "phase": "bo",
+      "y": 0.7897225407890083,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 410.479,
+        "intensity_max": 1.061093750000001,
+        "fwhm": 75.92051929824567,
+        "match_score": 0.7897225407890083,
+        "intensity_at_lambda": 1.0573828125000018,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.9666390461810965,
+        "term_intensity": 0.28129258670387464,
+        "term_fwhm": 0.8392364876109881
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_072.txt",
+        "metrics": {
+          "lambda_max": 410.479,
+          "intensity_max": 1.061093750000001,
+          "fwhm": 75.92051929824567,
+          "match_score": 0.7897225407890083,
+          "intensity_at_lambda": 1.0573828125000018,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.9666390461810965,
+          "term_intensity": 0.28129258670387464,
+          "term_fwhm": 0.8392364876109881
+        },
+        "y": 0.7897225407890083,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 73,
+      "x": {
+        "Ag": 5.518340317635296,
+        "ASC": 5.518340317635296,
+        "KOH": 8.484260689081246,
+        "CTAB": 20.479058675648165
+      },
+      "sample_path": "scans\\campaign\\exp_073.txt",
+      "background_path": "scans\\campaign\\exp_073_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_073.csv",
+      "tube_index": 137,
+      "phase": "bo",
+      "y": 0.7482126982830886,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 412.647,
+        "intensity_max": 1.0759375,
+        "fwhm": 73.67643021295214,
+        "match_score": 0.7482126982830886,
+        "intensity_at_lambda": 1.0712286931818173,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.7124282134271285,
+        "term_intensity": 0.32770399535172406,
+        "term_fwhm": 0.9346522952884916
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_073.txt",
+        "metrics": {
+          "lambda_max": 412.647,
+          "intensity_max": 1.0759375,
+          "fwhm": 73.67643021295214,
+          "match_score": 0.7482126982830886,
+          "intensity_at_lambda": 1.0712286931818173,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.7124282134271285,
+          "term_intensity": 0.32770399535172406,
+          "term_fwhm": 0.9346522952884916
+        },
+        "y": 0.7482126982830886,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    },
+    {
+      "n": 74,
+      "x": {
+        "Ag": 5.958320368367595,
+        "ASC": 5.958320368367595,
+        "KOH": 15.602074847281074,
+        "CTAB": 12.48128441598374
+      },
+      "sample_path": "scans\\campaign\\exp_074.txt",
+      "background_path": "scans\\campaign\\exp_074_background.txt",
+      "schedule_path": "campaign_runs\\schedules\\exp_074.csv",
+      "tube_index": 138,
+      "phase": "bo",
+      "y": 0.7857843648792795,
+      "valid": true,
+      "gates_ok": true,
+      "reason": "",
+      "metrics": {
+        "lambda_max": 407.223,
+        "intensity_max": 1.3200390624999996,
+        "fwhm": 70.87774039087236,
+        "match_score": 0.7857843648792795,
+        "intensity_at_lambda": 1.3088032670454561,
+        "term_gate_Imin": 1.0,
+        "term_gate_fwhm": 1.0,
+        "term_lambda": 0.16809665712394917,
+        "term_intensity": 0.9911160525306464,
+        "term_fwhm": 0.9961552690083656
+      },
+      "features": {
+        "path": "scans\\campaign\\exp_074.txt",
+        "metrics": {
+          "lambda_max": 407.223,
+          "intensity_max": 1.3200390624999996,
+          "fwhm": 70.87774039087236,
+          "match_score": 0.7857843648792795,
+          "intensity_at_lambda": 1.3088032670454561,
+          "term_gate_Imin": 1.0,
+          "term_gate_fwhm": 1.0,
+          "term_lambda": 0.16809665712394917,
+          "term_intensity": 0.9911160525306464,
+          "term_fwhm": 0.9961552690083656
+        },
+        "y": 0.7857843648792795,
+        "primary": "match_score",
+        "valid": true,
+        "gates_ok": true,
+        "reason": ""
+      }
+    }
+  ],
+  "started_at": 1794227693.2452781,
+  "finished_at": null,
+  "control": "running",
+  "stop_status": {
+    "n_obs": 74,
+    "n_ok": 74,
+    "best_y": 0.9033562718922709,
+    "no_improve": 6,
+    "elapsed_s": 93635.19051909447,
+    "should_stop": false,
+    "stop_reason": [],
+    "maximize": true,
+    "phase": "bo",
+    "ihs_queue_left": 0,
+    "n_init": 30,
+    "tube_counter": 139
+  },
+  "objective": {
+    "metrics": [
+      "lambda_max",
+      "intensity_max",
+      "fwhm",
+      "match_score",
+      "intensity_at_lambda"
+    ],
+    "primary": "match_score",
+    "maximize": true,
+    "window_nm": [
+      340.0,
+      750.0
+    ],
+    "mode": "target"
+  },
+  "paths": {
+    "campaign_dir": "E:\\BAR2\\BAR2_UVVis\\project\\campaign_runs",
+    "points_csv": "E:\\BAR2\\BAR2_UVVis\\project\\campaign_runs\\points.csv",
+    "state_json": "E:\\BAR2\\BAR2_UVVis\\project\\campaign_runs\\state.json",
+    "log": "E:\\BAR2\\BAR2_UVVis\\project\\campaign_runs\\campaign.log"
+  },
+  "chemistry": "total=40; always_on=['Ag', 'ASC']; Ag:ASC=1:1; min_if_on=10% (4)"
+}

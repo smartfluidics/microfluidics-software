@@ -1,27 +1,42 @@
 ﻿# microfluidics-software
 
-SmartFluidics microfluidics closed-loop / supervisor software.
+ПО SmartFluidics: closed-loop микрофлюидика + UV–Vis / SAXS + portable-сборка.
 
-## Packages
+Репозиторий специально разделён на **три независимые части**:
 
-| Folder | Description |
-|--------|-------------|
-| [`mf_supervisor/`](mf_supervisor/) | Supervised lab: DeviceOwner, closed-loop UV–Vis/SAXS, Ag NP TargetSpec (λ + FWHM) |
-| [`mf_portable_supervisor/`](mf_portable_supervisor/) | Portable pack tooling (`portable/MF`, USB scripts). Runtime (~1.3 GB) is **not** in git — build with `make_portable.bat` |
+| Папка | Что внутри |
+|-------|------------|
+| [`mf_software/`](mf_software/) | Основной lab-код: DeviceOwner / supervisor, closed-loop, ноутбуки |
+| [`portable/`](portable/) | Портативная сборка (свой Python на флешке), скрипты USB |
+| [`silver/`](silver/) | Оптимизация серебра (λ + FWHM): обработка, данные кампании, спектры, фигуры |
 
-## Quick start (lab)
+Каждая папка имеет свой `README.md`.
 
+## Быстрый старт
+
+**Lab (ПК с conda/pip):**
 ```bat
-cd mf_supervisor
+cd mf_software
 pip install -r requirements.txt
-# or conda: environment.yml
-# open closed_loop_run.ipynb
+:: открой closed_loop_run.ipynb
 ```
 
-## Portable
-
+**Portable (флешка / свой runtime):**
 ```bat
-cd mf_portable_supervisor
-make_portable.bat
+cd portable
+:: собрать runtime один раз: make_portable.bat
 portable\MF\START_MF.bat
 ```
+
+**Серебро (цель по положению и ширине пика):**
+```bat
+cd silver
+:: см. silver/README.md
+:: код цели живёт в mf_software/closed_loop/objective.py (TargetSpec)
+:: данные кампании — в silver/data/
+```
+
+## Что не лежит в git
+
+- `portable/**/runtime/` (~1.3 GB Python) — собирается `make_portable.bat`
+- живые `scans/`, `campaign_runs/`, COM-конфиги `mf_heads.json`
